@@ -1,0 +1,11 @@
+
+#vd09-dialog{width:min(94vw,700px);max-height:90vh;overflow:auto;background:#151515;color:#eee;border:1px solid #8c713f;border-radius:12px;padding:16px}
+#vd09-dialog::backdrop{background:#000b}
+.vd09-cab{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.vd09-cab h2{margin:0;color:#e2bd70;font-size:20px}
+#vd09-dialog section{margin:12px 0;padding:12px;border:1px solid #3a3430;border-radius:8px}
+#vd09-dialog h3{margin:0 0 8px;font-size:15px;color:#e2bd70}
+#vd09-dialog ul{margin:8px 0;padding-inline-start:20px}
+#vd09-dialog li{margin:6px 0;overflow-wrap:anywhere}
+#vd09-dialog p{margin:6px 0;overflow-wrap:anywhere}
+#vd09-documento{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5;margin-top:10px}

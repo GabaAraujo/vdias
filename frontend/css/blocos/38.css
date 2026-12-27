@@ -1,0 +1,12 @@
+
+#vd93-aviso,#vd93-erro,#vd93-ftitulo{grid-column:1/-1;min-width:0}
+#vd93-aviso{border:1px solid #665132;border-radius:12px;margin:5px 0;padding:12px}
+#vd93-aviso legend{color:#ffcd58;padding:0 6px}
+#vd93-aviso label{display:block;margin:6px 0}
+#vd93-aviso .vd-input{font-size:16px;width:100%;min-width:0;margin-top:4px}
+#vd93-pessoas{max-height:175px;overflow:auto}
+#vd93-pessoas label{padding:8px 0;font-size:14px;border-bottom:1px solid #333}
+#vd93-pessoas input{width:19px;height:19px;vertical-align:middle;margin-right:8px;accent-color:#ffcd58}
+#vd93-aviso small{color:#bbb}#vd93-erro{color:#ffada3}#vd93-erro:empty{display:none}
+#vd485-avisos article{background:#211e15;border-left:3px solid #ffcb51;padding:12px;margin:10px 0;overflow-wrap:anywhere;white-space:pre-wrap}
+#vd485-avisos strong{display:block;color:#ffcb51;margin-bottom:6px;font-size:14px}

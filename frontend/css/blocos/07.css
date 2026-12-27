@@ -1,0 +1,27 @@
+
+/* Premium: unified composition, no additional image or network request. */
+#screen-home .vdp-home{position:relative;isolation:isolate;gap:0;background:#070707;align-items:center}
+#screen-home .vdp-copy{position:relative;z-index:1;padding:20px 0}
+#screen-home .vdp-portrait{border:0;border-radius:0;background:transparent;aspect-ratio:3/4;overflow:hidden}
+#screen-home .vdp-portrait img{object-fit:contain;object-position:center top;filter:saturate(.72) brightness(.94);mask-image:linear-gradient(to bottom,#000 0%,#000 65%,transparent 99%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 65%,transparent 99%)}
+#screen-home .vdp-portrait:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#070707,transparent 24%,transparent 78%,#070707),linear-gradient(0deg,#070707,transparent 30%)}
+#screen-home .vdp-portrait figcaption{display:none}
+#screen-home .vdp-install{background:transparent;border:0;box-shadow:none;padding:0!important;margin:8px 0 0!important}
+#screen-home #vdmobile-open{border:0;background:transparent;color:#bca77c;font-size:12px;min-height:38px;padding:6px 0;letter-spacing:.4px}
+#screen-home .vdp-actions small{display:block;font-size:11px;margin:2px 0 0}
+#screen-home .vdp-verse{border:0;color:#bca77c;font-size:11px}
+@media(max-width:700px){
+body:has(#screen-home.active) .app-viewport{padding:8px 18px 14px}
+#screen-home .vdp-home{display:flex;gap:0;align-items:stretch}
+#screen-home .vdp-copy{display:contents}
+#screen-home .vdp-brand{order:0;padding:8px 0 0;position:relative;z-index:1}
+#screen-home .vdp-portrait{order:1;height:clamp(205px,32svh,290px);margin:-4px -18px -34px;aspect-ratio:auto}
+#screen-home .vdp-portrait img{object-fit:contain;object-position:center top}
+#screen-home .vdp-message{order:2;position:relative;z-index:1;text-align:center}
+#screen-home .vdp-message h2{font-size:clamp(24px,6.6vw,30px);line-height:1.13;margin:6px 0}
+#screen-home .vdp-kicker{font-size:9px;letter-spacing:1.2px}
+#screen-home .vdp-intro{font-size:12px;margin:8px 0 14px}
+#screen-home .vdp-actions{order:3;gap:8px;position:relative;z-index:1}
+#screen-home .vdp-install{order:4}
+#screen-home .vdp-verse{order:5;text-align:center;padding:6px 0;margin:0}
+}

@@ -1,0 +1,59 @@
+{
+  "versao": "2026-12-27",
+  "capacidadeAlvoAtivos": 150,
+  "rotatividade": "Alunos entram e saem. O teto de 150 vale para ativos. Inativos permanecem no banco com status.",
+  "regras": "Cliente não lê nem grava. Só a API do servidor acessa o banco.",
+  "auth": {
+    "treinador": "Firebase Auth com e-mail e senha",
+    "aluno": "Firebase Auth; o código atual pode continuar como vínculo do cadastro até a troca de login ser aprovada",
+    "banco": "Firestore fechado no cliente. A API confere o token do Auth."
+  },
+  "statusAluno": ["Ativo", "Pausado", "Encerrado", "Inativo"],
+  "colecoes": {
+    "alunos/{codigo}": {
+      "papel": "Cadastro e resumo. Inativo não é apagado. O painel lista Ativo por padrão.",
+      "campos": ["codigo", "nome", "status", "tipo", "freq", "objetivo", "nivel", "inicio", "encerradoEm", "teste", "resumo.ultimaSessao", "resumo.sessoesSemana", "resumo.ultimaAvaliacao"]
+    },
+    "alunos/{codigo}/prescricoes/{id}": {
+      "papel": "Plano vigente e versões. Sempre filtrado pelo código."
+    },
+    "alunos/{codigo}/sessoes/{id}": {
+      "papel": "Uma sessão de treino por documento, com as séries dentro. Sessões com mais de 18 meses podem ir para arquivo no Drive."
+    },
+    "alunos/{codigo}/avaliacoes/{id}": {
+      "papel": "Avaliação física do aluno. Permanece com o cadastro inativo."
+    },
+    "alunos/{codigo}/anamnese/{id}": {
+      "papel": "Anamnese e versões. Permanece com o cadastro inativo."
+    },
+    "pagamentos/{id}": {
+      "papel": "Lançamentos financeiros. Consulta por codigo + vencimento. Permanecem após a saída do aluno."
+    },
+    "agenda/{id}": {
+      "papel": "Espelho dos compromissos. A Agenda Google continua sendo a origem dos horários."
+    },
+    "catalogo/exercicios": {
+      "papel": "Catálogo compartilhado."
+    },
+    "painel/dashboard": {
+      "papel": "Contadores agregados só de alunos ativos. O painel não varre o histórico inteiro."
+    },
+    "arquivo/{ano}": {
+      "papel": "Índice do que foi arquivado no Drive. O Firestore guarda o ponteiro, não o histórico antigo completo."
+    }
+  },
+  "retencao": {
+    "cadastroInativo": "Manter no Firestore",
+    "anamneseAvaliacaoPagamento": "Manter no Firestore",
+    "sessoesRecentes": "18 meses no Firestore",
+    "sessoesAntigas": "Arquivo no Drive, com backup já usado pelo V.DIAS"
+  },
+  "proibido": [
+    "Apagar aluno inativo só para liberar espaço",
+    "Ler a coleção inteira de sessões para montar o dashboard",
+    "Listar inativos no painel padrão",
+    "Guardar CPF, anamnese ou pagamento no documento de lista do painel",
+    "Abrir leitura ou escrita no navegador enquanto as regras estiverem fechadas",
+    "Copiar a planilha de produção para este projeto de teste"
+  ]
+}

@@ -1,0 +1,282 @@
+
+/* Painel do treinador */
+body:has(#screen-coach-painel.active) main.app-viewport {
+  max-width: 1440px;
+  padding: clamp(14px, 2.6vw, 36px);
+}
+#screen-coach-painel {
+  --painel-ouro: #efc56f;
+  --painel-texto: #f5f1e9;
+  --painel-secundario: #b7b2aa;
+  --painel-linha: #32302c;
+  --painel-superficie: #181816;
+}
+#screen-coach-painel .painel-cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 22px;
+  padding: 19px clamp(16px, 2.2vw, 30px);
+  background: linear-gradient(110deg, #242017 0%, #171715 55%, #141413 100%);
+  border: 1px solid #3c3425;
+  border-top: 2px solid #a9813d;
+  border-radius: 16px;
+}
+#screen-coach-painel .painel-marca {
+  color: var(--painel-ouro);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .19em;
+}
+#screen-coach-painel .painel-cabecalho .nav-title {
+  margin-top: 4px;
+  color: var(--painel-texto);
+  font-size: clamp(22px, 2.7vw, 34px);
+  line-height: 1.12;
+  font-weight: 750;
+  letter-spacing: -.035em;
+}
+#screen-coach-painel .painel-acoes-topo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+#screen-coach-painel #btn-goto-novo-aluno {
+  width: auto;
+  min-height: 44px;
+  padding: 0 16px;
+  margin: 0;
+  background: var(--painel-ouro);
+  color: #17120a;
+  border-radius: 9px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+#screen-coach-painel #btn-goto-novo-aluno:hover { background: #ffda92; }
+#screen-coach-painel #btn-sino, #screen-coach-painel #btn-coach-recarregar {
+  width: 44px;
+  height: 44px;
+  border-radius: 9px;
+  border: 1px solid var(--painel-linha);
+  background: #1d1d1a;
+  color: var(--painel-texto);
+}
+#screen-coach-painel #btn-coach-sair { min-height: 44px; color: var(--painel-secundario); font-size: 13px; }
+#screen-coach-painel .vd8341-layout { display: grid; gap: 14px; align-items: start; }
+#screen-coach-painel .vd8341-main { min-width: 0; }
+#screen-coach-painel #vd8341-menu-toggle { min-height: 44px; margin: 0 0 12px; }
+#screen-coach-painel #vd8341-menu {
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  background: #131311;
+  border: 1px solid var(--painel-linha);
+  border-radius: 13px;
+}
+#screen-coach-painel #vd8341-menu.vd8341-open { display: flex; }
+#screen-coach-painel .painel-menu-grupo + .painel-menu-grupo { border-top: 1px solid #292824; padding-top: 10px; }
+#screen-coach-painel .vd8341-menu-label {
+  margin: 0 0 4px;
+  padding: 0 9px;
+  color: var(--painel-secundario);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+#screen-coach-painel #vd8341-menu button {
+  display: flex;
+  justify-content: flex-start;
+  text-align: left;
+  width: 100%;
+  min-height: 44px;
+  margin: 0;
+  padding: 9px 10px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 580;
+  color: var(--painel-texto);
+  white-space: normal;
+}
+#screen-coach-painel #vd8341-menu button:hover,
+#screen-coach-painel #vd8341-menu button[aria-expanded="true"] {
+  background: #29231a;
+  border-color: #55452a;
+  color: var(--painel-ouro);
+}
+#screen-coach-painel .painel-lista-cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+#screen-coach-painel .painel-lista-cabecalho h2 {
+  margin: 0;
+  font-size: 23px;
+  letter-spacing: -.025em;
+  color: var(--painel-texto);
+}
+#screen-coach-painel #coach-total-alunos { color: var(--painel-secundario); font-size: 13px; }
+#screen-coach-painel .painel-lista-acoes { display: flex; gap: 7px; align-items: center; }
+#screen-coach-painel #btn-coach-recolher-alunos {
+  min-height: 44px;
+  padding: 0 11px;
+  border: 1px solid var(--painel-linha);
+  border-radius: 9px;
+  color: var(--painel-texto);
+}
+#screen-coach-painel .painel-controles {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+#screen-coach-painel .painel-busca { position: relative; min-width: 0; }
+#screen-coach-painel .painel-busca::before {
+  content: '';
+  position: absolute;
+  left: 15px;
+  top: 15px;
+  width: 11px;
+  height: 11px;
+  border: 2px solid #b7b2aa;
+  border-radius: 50%;
+  pointer-events: none;
+}
+#screen-coach-painel .painel-busca::after {
+  content: '';
+  position: absolute;
+  top: 27px;
+  left: 27px;
+  width: 6px;
+  height: 2px;
+  background: #b7b2aa;
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+#screen-coach-painel #coach-busca-input {
+  width: 100%;
+  height: 46px;
+  padding: 0 13px 0 42px;
+  background: #171715;
+  border: 1px solid var(--painel-linha);
+  border-radius: 10px;
+  font-size: 14px;
+  color: var(--painel-texto);
+}
+#screen-coach-painel #coach-busca-input::placeholder { color: var(--painel-secundario); }
+#screen-coach-painel .filtro-tipo {
+  display: flex;
+  gap: 3px;
+  padding: 3px;
+  margin: 0;
+  background: #171715;
+  border: 1px solid var(--painel-linha);
+  border-radius: 10px;
+}
+#screen-coach-painel .filtro-tipo button {
+  min-height: 38px;
+  padding: 0 12px;
+  color: var(--painel-secundario);
+  border: 1px solid transparent;
+  border-radius: 7px;
+  font-size: 13px;
+}
+#screen-coach-painel .filtro-tipo button.on {
+  color: #ffda92;
+  background: #312719;
+  border-color: #614a2a;
+}
+#coach-alunos-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 13px;
+}
+#coach-alunos-list > .painel-aluno {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 11px;
+  min-width: 0;
+  padding: 15px;
+  background: var(--painel-superficie);
+  border: 1px solid var(--painel-linha);
+  border-radius: 13px;
+  overflow-wrap: anywhere;
+}
+#coach-alunos-list > .painel-aluno:focus-within { border-color: #7e653a; }
+#coach-alunos-list .painel-aluno-cabecalho {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  gap: 10px;
+  align-items: start;
+}
+#coach-alunos-list .painel-iniciais {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #53432c;
+  border-radius: 10px;
+  background: #2d2418;
+  color: #ffda92;
+  font-size: 14px;
+  font-weight: 750;
+}
+#coach-alunos-list .painel-aluno-nome { margin: 0; font-size: 16px; line-height: 1.25; color: var(--painel-texto); }
+#coach-alunos-list .painel-id-aluno { margin-top: 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 3px 6px; }
+#coach-alunos-list .painel-id-aluno .mono-code { font-size: 12px; }
+#coach-alunos-list .btn-copiar-cod { min-height: 26px; padding: 0 5px; font-size: 11px; color: var(--painel-secundario); }
+#coach-alunos-list .painel-situacao { display: grid; justify-items: end; gap: 5px; }
+#coach-alunos-list .tag-status { white-space: nowrap; font-size: 10px; }
+#coach-alunos-list .painel-frequencia { color: var(--painel-secundario); font-size: 11px; white-space: nowrap; }
+#coach-alunos-list .painel-identidade { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 4px; }
+#coach-alunos-list .painel-modalidade {
+  padding: 3px 8px; border-radius: 20px; border: 1px solid #544265;
+  color: #dec2ff; background: #292036; font-size: 11px; font-weight: 650;
+}
+#coach-alunos-list .painel-modalidade.presencial { border-color: #35516b; background: #172b3a; color: #a9d6ff; }
+#coach-alunos-list .painel-detalhes { display: grid; align-content: start; gap: 4px; font-size: 13px; color: var(--painel-secundario); }
+#coach-alunos-list .painel-detalhes p { margin: 0; }
+#coach-alunos-list .painel-email { font-size: 12px; }
+#coach-alunos-list .painel-email.verificado { color: #7cdbac; }
+#coach-alunos-list .painel-email.ausente { color: var(--painel-ouro); }
+#coach-alunos-list .aluno-card-acoes {
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr) 44px;
+  margin: 0;
+  padding-top: 10px;
+  border-top: 1px solid #302e28;
+}
+#coach-alunos-list .btn-acao-principal,
+#coach-alunos-list .btn-mais-acoes { min-height: 44px; border-radius: 8px; }
+#coach-alunos-list .btn-prescrever-principal { color: #ffda92; background: #312719; border: 1px solid #685030; }
+#coach-alunos-list .btn-prescrever-principal:hover { background: #45351f; }
+#coach-alunos-list .btn-evolucao-principal,
+#coach-alunos-list .btn-mais-acoes { color: var(--painel-texto); background: #21211e; border: 1px solid #3c3a33; }
+#coach-alunos-list .btn-evolucao-principal:hover,
+#coach-alunos-list .btn-mais-acoes:hover { background: #2d2b25; }
+#coach-alunos-list .painel-sem-alunos { grid-column: 1/-1; text-align: center; padding: 30px 15px; color: var(--painel-secundario); }
+#screen-coach-painel :is(button,input,a):focus-visible { outline: 2px solid var(--painel-ouro); outline-offset: 2px; }
+@media (min-width: 790px) {
+  #screen-coach-painel .vd8341-layout { grid-template-columns: 200px minmax(0, 1fr); gap: 22px; }
+  #screen-coach-painel #vd8341-menu-toggle { display: none; }
+  #screen-coach-painel #vd8341-menu { display: flex; position: sticky; top: 16px; }
+}
+@media (min-width: 960px) {
+  #screen-coach-painel .painel-controles { grid-template-columns: minmax(200px, 1fr) auto; }
+}
+@media (min-width: 1020px) {
+  #coach-alunos-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  #screen-coach-painel .painel-cabecalho { flex-wrap: wrap; gap: 13px; margin-bottom: 12px; }
+  #screen-coach-painel .painel-acoes-topo { width: 100%; }
+  #screen-coach-painel #btn-goto-novo-aluno { flex: 1; }
+  #screen-coach-painel .filtro-tipo button { min-height: 44px; padding-inline: 6px; }
+  #screen-coach-painel #coach-busca-input { font-size: 16px; }
+  #coach-alunos-list > .painel-aluno { padding: 12px; }
+  #coach-alunos-list .painel-iniciais { width: 34px; height: 34px; }
+}

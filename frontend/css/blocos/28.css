@@ -1,0 +1,8 @@
+
+#vd08-feedback { margin-bottom: 16px; }
+#vd08-feedback summary { cursor: pointer; color: var(--gold, #ffc93c); font-weight: 700; }
+#vd08-feedback form { display: grid; gap: 8px; margin: 12px 0; }
+#vd08-feedback textarea { resize: vertical; }
+#vd08-lista article { border-top: 1px solid #333; margin-top: 12px; padding-top: 12px; }
+#vd08-lista time { color: #aaa; font-size: 12px; }
+#vd08-lista p { margin: 6px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }

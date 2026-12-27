@@ -1,0 +1,23 @@
+
+#screen-prescrever .vd-presc-toolbar{align-items:end;grid-template-columns:repeat(2,minmax(0,1fr)) auto}
+#screen-prescrever .vd-presc-principal{background:#ffc93c;color:#16120a;border-radius:9px}
+#screen-prescrever .vd-presc-fold #vd44box{margin-top:8px}
+#vd-plano-pdf fieldset{margin:12px 0;padding:10px;border:1px solid #555;border-radius:8px}
+#vd-plano-pdf fieldset label{display:inline-flex;gap:6px;margin:5px 12px 5px 0}
+#vd-plano-pdf button[data-preview],#vd-plano-pdf button[data-print]{margin-top:10px}
+#vd-plano-pdf [data-report]{padding-top:10px}
+.vd-print-note{white-space:pre-wrap;overflow-wrap:anywhere}
+#vd-plano-impressao{display:none}
+@media(max-width:650px){
+ #screen-prescrever .vd-presc-toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #vd-abrir-plano-pdf{grid-column:1/-1}
+}
+@media print{
+ body:has(#vd-plano-impressao)>:not(#vd-plano-impressao){display:none!important}
+ body:has(#vd-plano-impressao) #vd-plano-pdf::backdrop{display:none!important}
+ html:has(#vd-plano-impressao),body:has(#vd-plano-impressao){background:white!important;color:black!important;height:auto!important;overflow:visible!important}
+ #vd-plano-impressao{display:block!important;color:black;background:white;font:11pt/1.4 Arial,sans-serif}
+ #vd-plano-impressao section+section{break-before:page}
+ #vd-plano-impressao h2,#vd-plano-impressao h3{break-after:avoid}
+ #vd-plano-impressao li{margin-bottom:4px;break-inside:avoid}
+}

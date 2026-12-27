@@ -1,0 +1,8 @@
+
+#vd45-consulta{margin:0 0 16px;overflow-wrap:anywhere}
+#vd45-consulta[hidden],#vd45-plano[hidden]{display:none!important}
+#vd45-consulta button{width:auto;min-height:46px;white-space:normal}
+#vd45-plano{background:#121214;padding:16px;border-radius:14px;margin-top:8px;max-height:60vh;overflow:auto;font-size:15px;line-height:1.55;color:#fafafa}
+#vd45-plano select{font-family:Arial,sans-serif!important;height:48px!important;min-height:48px;padding:0 10px!important;line-height:normal!important;box-sizing:border-box;margin:12px 0;width:100%;font-size:16px}
+#vd45-plano article{border-top:1px solid #383838;padding:12px 0;margin-top:10px;white-space:pre-wrap}
+#vd45-plano strong{color:#ffcb43}

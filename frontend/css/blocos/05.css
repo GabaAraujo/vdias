@@ -1,0 +1,16 @@
+
+/* 10.12.1: explicit grid placement, mobile projection only. */
+@media(max-width:899px){
+#vd1010-present .vd1212-projection{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto auto auto;gap:12px;min-width:0}
+#vd1010-present .vd1212-projection>.vd1011-select{display:contents}
+#vd1010-present .vd1212-projection>.vd1011-select>div:first-child{grid-column:1;grid-row:1;min-width:0;width:100%}
+#vd1010-present .vd1212-projection>.vd1011-stage{grid-column:1;grid-row:2;min-width:0;width:100%}
+#vd1010-present .vd1212-projection .vd1212-editor{grid-column:1;grid-row:3;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;box-sizing:border-box;padding:10px;border:1px solid #333;border-radius:8px}
+#vd1010-present .vd1212-projection .vd1212-editor>h3,#vd1010-present .vd1212-projection .vd1212-editor>p,#vd1010-present .vd1212-projection .vd1212-editor>button{grid-column:1/-1;margin:0}
+#vd1010-present .vd1212-projection .vd1212-editor>label{min-width:0;margin:0;align-content:start;overflow-wrap:anywhere}
+#vd1010-present .vd1212-projection .vd1212-editor input,#vd1010-present .vd1212-projection .vd1212-editor select{width:100%;min-width:0;box-sizing:border-box;font-size:16px;min-height:40px}
+#vd1010-present .vd1212-projection>.vd1010-table{grid-column:1;grid-row:4}
+#vd1010-present .vd1212-projection>.vd1011-warning{grid-column:1;grid-row:5}
+#vd1010-present .vd1212-projection .vd1010-models .vd110-scroll{height:clamp(200px,36dvh,340px)}
+#vd1010-present .vd1212-projection .vd1010-models .vd1011-toolbar{justify-content:center}
+}

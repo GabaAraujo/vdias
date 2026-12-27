@@ -1,0 +1,30 @@
+
+body:has(#screen-evolucao.active[data-vd-visao="frequencia"]) main.app-viewport{width:100%;max-width:940px;padding-inline:clamp(12px,3vw,24px)}
+#vd-calendario-frequencia .vd10-cal-acoes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin:0 0 16px;padding:4px;border:1px solid #49433a;border-radius:10px;background:#111}
+#vd-calendario-frequencia .vd10-cal-acoes button{width:100%;min-height:42px;padding:6px;border-radius:7px;color:#ddd;font-size:13px;font-weight:700}
+#vd-calendario-frequencia .vd10-cal-acoes button[aria-pressed=true]{background:#ffc93c;color:#171207}
+.vd10-cal-acoes button:focus-visible,.vd10-cal-mesnav button:focus-visible{outline:2px solid #ffc93c;outline-offset:2px}
+.vd10-cal-mensal{max-width:610px;margin-inline:auto}
+.vd10-cal-mensal h3{margin:0 0 8px;color:#ffc93c;font-size:16px}
+.vd10-cal-mesnav{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px;margin-bottom:10px}
+.vd10-cal-mesnav time{text-align:center;text-transform:capitalize;color:#f1cb71;font-weight:700}
+.vd10-cal-mesnav button{min-width:40px;min-height:38px;border:1px solid #49433a;border-radius:7px;background:#191919;color:#eee}
+.vd10-cal-mensalgrade{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
+.vd10-cal-semana{margin-bottom:6px;color:#b6b6b6;font-size:11px}
+.vd10-cal-dia{display:grid;place-items:center;min-height:clamp(32px,6vw,44px);border:1px solid #2b2b2b;border-radius:6px;background:#1b1b1b;color:#ddd;font-size:13px}
+.vd10-cal-dia.vd10-cal-feito{background:#153a29;border-color:#347653;color:#78e8aa;font-weight:700}
+.vd10-cal-resumo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.vd10-cal-resumo label{display:flex;gap:6px;align-items:center}
+.vd10-cal-resumo select{width:auto;min-height:40px}
+.vd10-cal-grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,128px),1fr));gap:8px}
+.vd10-cal-mes{min-width:0;text-align:left;background:#171717;color:#eee;border:1px solid #393939;border-radius:8px;padding:8px;cursor:pointer}
+.vd10-cal-mes:focus-visible{outline:2px solid #ffc93c;outline-offset:2px}
+.vd10-cal-mes strong{display:block;color:#f1cb71;font-size:13px}
+.vd10-cal-mes small,.vd10-cal-legenda{color:#b6b6b6;font-size:11px}
+.vd10-cal-dias{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;margin-top:6px}
+.vd10-cal-dias span{display:grid;place-items:center;min-height:14px;border-radius:3px;background:#242424;font-size:9px;color:#ddd}
+.vd10-cal-dias .vd10-cal-treino{background:#256b4a;color:#fff;font-weight:700}
+.vd10-cal-dias .vd10-cal-vazio{background:transparent}
+.vd10-cal-legenda{margin:10px 0 0}
+.vd10-cal-incentivo{margin:0 0 14px;padding:10px 12px;border-left:2px solid #d2a848;color:#ddd;font-size:13px;line-height:1.5}
+.vd10-cal-incentivo strong{display:block;margin-top:4px;color:#f1cb71;font-weight:600}

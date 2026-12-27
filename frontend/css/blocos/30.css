@@ -1,0 +1,21 @@
+
+#vd-treino-dialogo { width:min(92vw,500px); max-height:90dvh; padding:18px; background:#171717; color:#f5f5f5; border:1px solid #4f4328; border-radius:16px; }
+#vd-treino-dialogo::backdrop { background:rgba(0,0,0,.74); }
+#vd-treino-dialogo h2 { color:#ffc93c; font-size:20px; margin:0 0 12px; }
+#vd-treino-checkin { display:grid; gap:14px; }
+#vd-treino-mensagem { margin:0; line-height:1.5; white-space:pre-wrap; overflow-wrap:anywhere; }
+#vd-treino-dialogo [hidden] { display:none!important; }
+.vd-treino-opcoes { margin:0; padding:0; min-width:0; border:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+.vd-treino-opcoes legend { font-weight:700; padding:0; margin-bottom:8px; }
+.vd-treino-opcoes label { display:flex; align-items:center; gap:6px; padding:8px; min-height:44px; border:1px solid #494949; border-radius:9px; cursor:pointer; font-size:14px; }
+.vd-treino-opcoes label:has(input:checked) { border-color:#ffc93c; background:#352b15; }
+.vd-treino-opcoes input { accent-color:#ffc93c; margin:0; }
+.vd-treino-opcoes .vd-treino-pular { grid-column:1/-1; }
+#vd-treino-comecar:disabled { opacity:.48; }
+.vd-treino-acoes { display:grid; gap:6px; }
+#vd-treino-iniciar-manual { margin:0 0 12px; }
+#vd-treino-painel summary { cursor:pointer; color:#ffc93c; font-weight:700; }
+#vd-treino-form-coach { display:grid; gap:8px; margin-top:12px; }
+#vd-treino-modelos { display:flex; gap:6px; flex-wrap:wrap; }
+#vd-treino-modelos button { width:auto; min-height:40px; padding:6px 10px; }
+#vd-treino-ultimo { font-size:14px; color:#dedede; }

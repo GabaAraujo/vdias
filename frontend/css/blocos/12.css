@@ -1,0 +1,1 @@
+.vd-presc-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.vd-presc-actions .btn-outline-gold{min-width:0;min-height:44px;padding:8px 4px;font-size:13px;line-height:1.2;white-space:normal;text-align:center;overflow-wrap:anywhere}@media(max-width:480px){.vd-presc-actions{gap:5px}.vd-presc-actions .btn-outline-gold{font-size:11px;padding:7px 3px}}

@@ -1,0 +1,8 @@
+
+@media(min-width:800px){body:has(#screen-novo-aluno.active,#screen-editar-aluno.active) .app-viewport{max-width:1060px}}
+.vd1462-form{width:100%;max-width:960px;margin-inline:auto;box-sizing:border-box}
+.vd1462-grupo{border:1px solid #77603377;border-radius:10px;margin:0 0 10px;padding:10px}
+.vd1462-grupo>summary{cursor:pointer;color:var(--accent,#ffc93c);font-weight:700}
+.vd1462-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,195px),1fr));gap:8px 12px;margin-top:8px;align-items:start}
+.vd1462-grid>.form-group{margin:0}.vd1462-grid label{min-width:0}.vd1462-grid .vd-input,.vd1462-grid .vd-select{width:100%}
+.vd1462-wide{grid-column:1/-1;margin:0;font-size:.875rem;overflow-wrap:anywhere}

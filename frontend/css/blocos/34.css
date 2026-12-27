@@ -1,0 +1,19 @@
+
+.exercise-card .vd473-registro{margin-top:8px}
+#screen-aluno-plano .exercise-card .vd473-registro .descanso-wrap{margin:0;padding:8px 10px}
+.vd473-registro .registro-compacto{margin:0}
+.vd473-registro .descanso-wrap + .registro-compacto{margin-top:6px}
+.v14ativo .vd473-registro{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.v14ativo .vd473-registro .descanso-wrap{flex:2 1 320px;min-width:0}
+.v14ativo .vd473-registro .registro-compacto{flex:1 1 238px;min-width:0;margin:0}
+.v14ativo .vd473-registro .rpe-wrap{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(78px,32%);align-items:center;gap:4px}
+.v14ativo .vd473-registro .rpe-label{margin:0;line-height:1.4}
+.v14ativo .vd473-registro .rpe-ajuda{margin:0;width:26px;height:26px}
+.v14ativo .vd473-registro .input-rpe{width:100%;margin:0}
+.v14ativo .vd473-registro .rpe-ajuda-texto{grid-column:1/-1}
+.vd473-recado{margin:3px 0 5px}
+.vd473-recado summary{cursor:pointer;font-size:14px;line-height:1.45;padding:10px 0;color:#eee}
+.vd473-recado summary::marker{color:#ffca47}
+.vd473-recado summary span{color:#bcbcbc;font-size:12px}
+.vd473-recado label{display:block;color:#dedede;font-size:13px;line-height:1.45;margin:0 0 6px}
+.vd473-recado textarea{width:100%;min-height:76px;font-size:16px;resize:vertical}

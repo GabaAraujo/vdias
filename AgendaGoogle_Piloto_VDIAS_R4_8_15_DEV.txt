@@ -1,0 +1,111 @@
+/** V.DIAS — Piloto isolado do motor Google Agenda (R4.8.15 DEV).
+ * Adicione como novo arquivo de script AgendaGooglePiloto no projeto R4.8.14.
+ * Não substitui GS/Index, não cria gatilhos, não acessa planilhas ou alunos.
+ * Execute pelo editor: VDIAS_PILOTO_LER_AGENDA; depois, se aprovado,
+ * VDIAS_PILOTO_TESTAR_GRAVACAO (cria, edita e exclui somente um evento de teste).
+ */
+function vdPilotoAutorizar_() {
+  var a=String(Session.getActiveUser().getEmail()||'').trim().toLowerCase();
+  var e=String(Session.getEffectiveUser().getEmail()||'').trim().toLowerCase();
+  if(!a||a!==e||EMAILS_TREINADOR.map(function(x){return String(x).toLowerCase().trim();}).indexOf(a)<0)
+    throw Error('Execute no editor do Apps Script com a conta autorizada do treinador.');
+}
+function vdPilotoNome_(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
+function vdPilotoDia_(s,n){
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(s))throw Error('Data inválida.');
+  var d=new Date(s+'T12:00:00Z');
+  if(!isFinite(d.getTime())||d.toISOString().slice(0,10)!==s)throw Error('Data inválida.');
+  d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10);
+}
+function vdPilotoInstante_(s,tz,h){return Utilities.parseDate(s+' '+(h||'00:00'),tz,'yyyy-MM-dd HH:mm');}
+function vdPilotoData_(d,tz){return Utilities.formatDate(d,tz,'yyyy-MM-dd');}
+function vdPilotoCalendario_(){
+  var id='04d6d242bec8337d0cce3dcc0e5ace4ca3694a921cea295c3964d078cb3330fe@group.calendar.google.com';
+  var cal=CalendarApp.getCalendarById(id);
+  // Apenas metadados de calendários profissionais; não consulta eventos de outras agendas.
+  var candidatos=CalendarApp.getAllCalendars().filter(function(c){return vdPilotoNome_(c.getName())==='v dias agenda profissional';}).map(function(c){return {id:c.getId(),nome:c.getName(),fuso:c.getTimeZone()};});
+  var r={idConfigurado:id,candidatosProfissionais:candidatos,acessivel:!!cal};
+  if(!cal){r.erro='ID configurado inacessível. Confira os candidatos profissionais.';return {relatorio:r,cal:null};}
+  r.nome=cal.getName();r.fuso=cal.getTimeZone();
+  r.nomeCorreto=vdPilotoNome_(r.nome)==='v dias agenda profissional';
+  r.outroIdComMesmoNome=candidatos.some(function(c){return c.id!==id;});
+  if(!r.nomeCorreto){r.erro='ID configurado não corresponde ao nome profissional esperado. Nenhum evento consultado.';return {relatorio:r,cal:null};}
+  return {relatorio:r,cal:cal};
+}
+function vdPilotoEvento_(ev,tz){
+  var ini=ev.getStartTime(),fim=ev.getEndTime(),inteiro=ev.isAllDayEvent(),titulo=ev.getTitle();
+  return {id:ev.getId(),inicio:vdPilotoData_(ini,tz),fim:vdPilotoData_(new Date(fim.getTime()-1),tz),diaInteiro:inteiro,ferias:/\bferias\b/.test(vdPilotoNome_(titulo)),inicioISO:ini.toISOString(),fimExclusivoISO:fim.toISOString()};
+}
+function vdPilotoResumo_(eventos,tz,alvo){
+  var r={retornados:eventos.length,ferias:[],feriasNoDiaAlvo:0,errosLeitura:0};
+  eventos.forEach(function(ev){try{var x=vdPilotoEvento_(ev,tz);if(x.ferias){r.ferias.push({inicio:x.inicio,fim:x.fim,diaInteiro:x.diaInteiro});if(x.inicio<=alvo&&alvo<=x.fim)r.feriasNoDiaAlvo++;}}catch(e){r.errosLeitura++;}});return r;
+}
+function vdPilotoTentar_(fn){try{return {ok:true,dados:fn()};}catch(e){return {ok:false,erro:String(e.message||e)};}}
+function vdPilotoLerAvancado_(id,tz,ini,fim,alvo){
+  if(typeof Calendar==='undefined'||!Calendar.Events)return {disponivel:false,nota:'Serviço avançado opcional não habilitado. CalendarApp continua disponível.'};
+  var token,cont=0,ferias=[],paginas=0;
+  do{
+    var p={timeMin:vdPilotoInstante_(ini,tz).toISOString(),timeMax:vdPilotoInstante_(vdPilotoDia_(fim,1),tz).toISOString(),timeZone:tz,singleEvents:true,showDeleted:false,maxResults:2500};
+    if(token)p.pageToken=token;
+    var res=Calendar.Events.list(id,p);paginas++;
+    (res.items||[]).forEach(function(e){cont++;if(!/\bferias\b/.test(vdPilotoNome_(e.summary)))return;
+      if(!e.start||!e.end)return;
+      var a=e.start.date||vdPilotoData_(new Date(e.start.dateTime),tz),b=e.end.date?vdPilotoDia_(e.end.date,-1):vdPilotoData_(new Date(new Date(e.end.dateTime).getTime()-1),tz);
+      ferias.push({inicio:a,fim:b,diaInteiro:!!e.start.date});
+    });token=res.nextPageToken;
+    if(paginas>=20&&token)throw Error('Limite de páginas atingido; consulta incompleta.');
+  }while(token);
+  return {disponivel:true,retornados:cont,ferias:ferias,feriasNoDiaAlvo:ferias.filter(function(x){return x.inicio<=alvo&&alvo<=x.fim;}).length};
+}
+function VDIAS_PILOTO_LER_AGENDA(){
+  vdPilotoAutorizar_();
+  var x=vdPilotoCalendario_(),r={etapa:'LEITURA',calendario:x.relatorio,ok:false};
+  if(x.cal){
+    var c=x.cal,tz=c.getTimeZone(),ini='2026-12-24',fim='2026-12-31';
+    r.fusoScript=Session.getScriptTimeZone();
+    r.periodo=vdPilotoTentar_(function(){return vdPilotoResumo_(c.getEvents(vdPilotoInstante_(ini,tz),vdPilotoInstante_(vdPilotoDia_(fim,1),tz)),tz,fim);});
+    r.dia31=vdPilotoTentar_(function(){return vdPilotoResumo_(c.getEventsForDay(vdPilotoInstante_(fim,tz,'12:00')),tz,fim);});
+    r.dia01=vdPilotoTentar_(function(){var d=vdPilotoDia_(fim,1);return vdPilotoResumo_(c.getEventsForDay(vdPilotoInstante_(d,tz,'12:00')),tz,d);});
+    r.avancado=vdPilotoTentar_(function(){return vdPilotoLerAvancado_(c.getId(),tz,ini,fim,fim);});
+    r.ok=[r.periodo,r.dia31,r.avancado].some(function(v){return v.ok&&v.dados.feriasNoDiaAlvo>0;});
+    r.conclusao=r.ok?'Férias encontradas em 31/12 no ID profissional.':'Férias não comprovadas no ID profissional. Confira os resultados e eventuais IDs profissionais duplicados.';
+  }
+  console.log(JSON.stringify(r,null,2));return r;
+}
+function vdPilotoTemEvento_(cal,id,d,tz){return cal.getEventsForDay(vdPilotoInstante_(d,tz,'12:00')).some(function(e){return e.getId()===id;});}
+function VDIAS_PILOTO_TESTAR_GRAVACAO(){
+  vdPilotoAutorizar_();
+  var lock=LockService.getScriptLock();lock.waitLock(10000);
+  var r={etapa:'GRAVACAO',ok:false},ev=null,cal=null,tag='VDIAS_PILOTO_815:'+Utilities.getUuid();
+  try{
+    var x=vdPilotoCalendario_();r.calendario=x.relatorio;cal=x.cal;
+    if(!cal)throw Error(x.relatorio.erro);
+    // Evita criar eventos em datas reais das férias e na janela de 60 dias da rotina antiga.
+    var tz=cal.getTimeZone(),sTZ=Session.getScriptTimeZone();
+    if(tz!==sTZ)throw Error('Fusos do script e da agenda diferem. Teste de escrita suspenso para não criar em data errada.');
+    var ini=vdPilotoDia_(vdPilotoData_(new Date(),tz),90),fim=vdPilotoDia_(ini,7),excl=vdPilotoDia_(fim,1);
+    ev=cal.createAllDayEvent('[V.DIAS TESTE TEMPORÁRIO — NÃO É UM COMPROMISSO]',vdPilotoInstante_(ini,tz,'12:00'),vdPilotoInstante_(excl,tz,'12:00'),{description:tag,sendInvites:false});
+    r.idTeste=ev.getId();ev.removeAllReminders();
+    if(typeof ev.setTransparency==='function'&&CalendarApp.EventTransparency)ev.setTransparency(CalendarApp.EventTransparency.TRANSPARENT);
+    var lido=cal.getEventById(r.idTeste);
+    r.criado=!!lido&&lido.getDescription()===tag;
+    if(!r.criado)throw Error('Evento criado mas não relido pelo ID.');
+    var normal=vdPilotoEvento_(lido,tz);
+    r.periodo={inicio:normal.inicio,fim:normal.fim};
+    r.oitoDias=normal.diaInteiro&&normal.inicio===ini&&normal.fim===fim;
+    r.primeiroDia=vdPilotoTemEvento_(cal,r.idTeste,ini,tz);
+    r.ultimoDia=vdPilotoTemEvento_(cal,r.idTeste,fim,tz);
+    r.foraDoPeriodo=!vdPilotoTemEvento_(cal,r.idTeste,excl,tz);
+    lido.setTitle('[V.DIAS TESTE TEMPORÁRIO — EDITADO]');
+    var novoFim=vdPilotoDia_(fim,1);
+    lido.setAllDayDates(vdPilotoInstante_(ini,tz,'12:00'),vdPilotoInstante_(vdPilotoDia_(novoFim,1),tz,'12:00'));
+    var editado=cal.getEventById(r.idTeste);
+    r.edicao=!!editado&&editado.getTitle()==='[V.DIAS TESTE TEMPORÁRIO — EDITADO]'&&vdPilotoEvento_(editado,tz).fim===novoFim;
+  }catch(e){r.erro=String(e.message||e);}
+  finally{
+    if(ev&&cal){try{var atual=cal.getEventById(ev.getId());if(atual){if(atual.getDescription()!==tag)throw Error('Marcador de segurança divergente. Remova somente o evento de teste manualmente.');atual.deleteEvent();}r.excluido=!cal.getEventById(ev.getId());}catch(e){r.excluido=false;r.erroLimpeza=String(e.message||e);}}
+    lock.releaseLock();
+  }
+  r.ok=!r.erro&&r.criado===true&&r.oitoDias===true&&r.primeiroDia===true&&r.ultimoDia===true&&r.foraDoPeriodo===true&&r.edicao===true&&r.excluido===true;
+  console.log(JSON.stringify(r,null,2));return r;
+}

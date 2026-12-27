@@ -1,0 +1,1 @@
+.vd-presc-delete-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.vd-presc-delete-actions button{background:#201313;color:#ff8989;border:1px solid #713c3c;border-radius:9px;min-height:40px;font-size:12px;cursor:pointer}.vd-presc-delete-actions button:disabled{opacity:.5}

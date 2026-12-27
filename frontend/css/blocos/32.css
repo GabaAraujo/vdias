@@ -1,0 +1,9 @@
+
+#vd44box:not(:empty){margin:0 0 12px}#vd44box>button{width:100%;min-height:44px;white-space:normal}
+#vd44box>div{padding:14px;border:1px solid #735e25;border-radius:14px;background:#121212;color:#ffc93c}
+#vd44box p{font-size:13px;color:#ddd;margin:8px 0}
+.vd44row,.vd44barra{display:flex;align-items:center;gap:8px;padding:5px 0;flex-wrap:wrap}
+.vd44row{color:white;border-bottom:1px solid #303030}.vd44row span{flex:1}
+#vd44box div button{min-width:44px;min-height:44px;border-radius:10px;background:#202020;color:#ffc93c;border:1px solid #695424;font-weight:700;cursor:pointer}
+#vd44box .vd44row button{font-size:21px}#vd44box .vd44barra button{flex:auto;padding:6px 9px}
+#vd44box .vd44barra button:last-child{background:#ffc93c;color:#101010}#vd44box button:disabled{opacity:.34;cursor:default}

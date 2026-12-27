@@ -1,0 +1,21 @@
+---
+description: Design System oficial da V.DIAS para qualquer alteração de interface
+alwaysApply: true
+---
+
+# Design System V.DIAS
+
+Antes de criar ou alterar interface:
+
+1. Consulte `docs/design-system/README.md` e os arquivos da pasta.
+2. Reutilize componentes existentes. Não invente um card, botão ou nav paralelo.
+3. Use os tokens de `frontend/css/vdias-ds.css`. Evite hex, px e raio soltos em código novo.
+4. Preserve preto e dourado. Um único ouro de ação: `#FFC93C`.
+5. Toda tela nova é responsiva e acessível (WCAG 2.2 AA como referência).
+6. Não altere regra de negócio, contrato de API, PIN ou fluxo de salvamento do treino.
+7. Edite `frontend/`. `hosting/public/` é gerado por `scripts/montar_hosting.py`.
+8. Atualize a documentação quando o padrão implementado mudar.
+
+Aluno: Hoje / Treino / Evolução / Mais. Uma ação principal por tela. Não invente duração de sessão.
+
+A referência atual de estados é `docs/design-system/patterns.md`. Para controles, usar `--line-control`, `--touch` e `--action-height`. Para a navegação responsiva, usar `--rail` e `--safe-bottom`. Manter as seções de Hoje separadas por divisórias e os destinos de Mais agrupados conforme `navigation.md`. Preservar nomes acessíveis e ícones consistentes.

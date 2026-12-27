@@ -1,0 +1,24 @@
+
+#adesao-resumo { display:block; margin:0 0 16px; color:#bbb; }
+.vd-indicador-aluno { margin:0 0 10px; }
+.vd-indicador-aluno p { margin:6px 0 10px; font-size:14px; color:#bbb; }
+.vd-indicador-aluno button { width:auto; min-height:42px; padding:6px 10px; margin:0 8px 4px 0; }
+.dash-card:hover,.dash-card:focus-visible { outline:1px solid #ffc93c; outline-offset:1px; }
+.vd-atalhos{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.vd-atalhos>.guia-execucao-aluno,.vd-atalhos>.vd-video-aluno{flex:1 1 110px;min-width:0;margin:0!important}
+.vd-atalhos>.guia-execucao-aluno{padding:6px 9px!important}
+.vd-atalhos summary{text-align:center}
+.vd-atalhos>.guia-execucao-aluno[open],.vd-atalhos>.vd-video-aluno:has(.vd842-player:not([hidden])){flex-basis:100%}
+.vd-atalhos .vd842-video-btn{width:100%;min-height:40px}
+.exercise-card .vdet,.exercise-card .vd-tec-info{margin:6px 0;border:1px solid #514328;border-radius:9px;background:linear-gradient(110deg,#241f14,#171612);padding:0 10px}
+.exercise-card :is(.vdet,.vd-tec-info) summary{cursor:pointer;color:#ffcc53;font-size:13px;font-weight:600;line-height:1.4;padding:11px 0}
+.exercise-card .vdet summary span{float:right;color:#ccc;font-size:11px;font-weight:400}
+.exercise-card :is(.vdet,.vd-tec-info) small{display:block;color:#c9c9c9;font-size:13px;line-height:1.45;margin-bottom:9px}
+.exercise-card .vdet input.vdet-val{height:36px;min-height:36px;font-size:14px}
+.exercise-card .vdet fieldset{display:flex;align-items:center;flex-wrap:wrap;gap:4px}
+.exercise-card .vdet-row{flex:1 1 185px}
+.exercise-card .vdet fieldset:has(.vdet-row:nth-child(2)) .vdet-row{flex-basis:100%}
+.exercise-card .vdet-add{padding:5px;font-size:12px;color:#ffcc53}
+.exercise-card .vdet output:empty{display:none!important}
+.exercise-card .vd-recado{margin:6px 0;border-left:2px solid #ffc93c;padding:3px 8px;font-size:13px;line-height:1.45;white-space:pre-line;overflow-wrap:anywhere}
+.exercise-card .vd-recado b{color:#ffcc53}

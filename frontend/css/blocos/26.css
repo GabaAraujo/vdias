@@ -1,0 +1,28 @@
+
+#vdComContracts>summary{font-size:16px;padding:4px 0;font-weight:700}
+#vd142-host>.vd142-aluno{display:block;font-size:14px;color:#d8d8d8;margin:12px 0}
+#vd142-host .vd142-atalhos,#vd142-host .vd142-resumo,#vd142-host .vd142-dados{grid-column:1/-1}
+#vd142-host .vd142-atalhos{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+#vd142-host .vd142-atalhos button{width:auto;min-height:44px}
+#vd142-host .vd142-resumo{background:#171717;border:1px solid #383838;border-radius:10px;padding:14px;margin:0}
+.vd142-resumo h3{font-size:17px;margin:0 0 10px}
+.vd142-metricas,.vd142-grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:10px}
+.vd142-metricas span{display:grid;gap:4px;padding:10px 12px;background:#111;border-radius:8px;overflow-wrap:anywhere}
+.vd142-metricas small{color:#bbb}.vd142-metricas strong{color:#f4d27e}
+#vd142-host .vd142-dados{padding:12px 14px;border:1px solid #383838;border-radius:8px}
+#vd142-host .vd142-dados summary{cursor:pointer;font-weight:700}
+#vd142-host .vd142-grade{padding-top:10px}
+#vd142-host .vd142-gestao{margin:0;padding:14px}
+#vd142-host .vd142-gestao[open] summary{margin-bottom:8px}
+#vd142-host .vd142-gestao button{width:auto;min-height:42px}
+#vd142-host .vd142-gestao .vd142-edicao{display:flex;flex-wrap:wrap;align-items:end;gap:8px;margin:10px 0}
+#vd142-host .vd142-gestao label{max-width:240px}
+#vd142-assinados{width:min(94vw,720px);max-height:90vh;overflow:auto;color:#eee;background:#151515;border:1px solid #73623a;border-radius:12px;padding:16px}
+#vd142-assinados::backdrop{background:#000b}
+.vd142-assina-topo{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.vd142-assina-topo h2{margin:0;color:#e2bd70;font-size:20px}
+.vd142-assina-lista{display:grid;gap:8px}
+.vd142-assina-lista article{border:1px solid #383838;border-radius:8px;padding:10px 12px}
+.vd142-assina-lista p{margin:5px 0}
+.vd142-assina-copia{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5;margin:12px 0}
+@media(max-width:600px){#vd142-host .vd142-atalhos button{flex:1 1 100%}}

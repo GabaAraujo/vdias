@@ -1,0 +1,24 @@
+---
+description: Padrões de frontend vanilla da V.DIAS
+globs: frontend/**/*.{html,css,js},docs/design-system/**/*.md
+alwaysApply: false
+---
+
+# Frontend V.DIAS
+
+- Stack: HTML, CSS e JS sem bundler. Não introduza React, Tailwind ou biblioteca nova sem decisão explícita.
+- IDs usados pelo motor (`btn-proximo-treino`, `vd09-abrir`, `vd1463-cal-aluno`, `btn-aluno-ver-evolucao`, `aluno-exercicios-list`) devem permanecer.
+- Navegação do aluno passa por `vd83Ir()`. Destinos antigos continuam alcançáveis em Mais.
+- Modo academia esconde cards visualmente. Não reescreva `renderAlunoExercicios()` para isso.
+- Controles de treino: altura mínima 44 px, input 16 px, foco visível, `prefers-reduced-motion`.
+- Não bloqueie zoom (`maximum-scale`, `user-scalable=no`).
+- Copy em português, frase normal, ação com o mesmo nome no botão e no resultado.
+- Depois de mudar `frontend/`, rode `python3 scripts/montar_hosting.py` antes de testar o hosting local.
+
+## Verificação de alterações visuais
+
+- Consultar `docs/design-system/validacao.md` e repetir os testes dos fluxos alterados. Usar dados fictícios apenas no ambiente de teste.
+- Em Hoje, consultar a retomada pelo motor com aluno e sessão. Não deduzir progresso pela presença de uma chave global ou pelo rótulo de um botão.
+- Preservar as distinções entre marcação, fila e confirmação do servidor. Recarregar durante o descanso não pode contar outra série.
+- Reutilizar a navegação em telas secundárias apenas no contexto do aluno. Conferir o espelho, o foco depois da navegação, o teclado em modais e as larguras de 320 a 1440 px.
+- Atualizar os padrões e a matriz de verificação com as mudanças. Não declarar conformidade com WCAG sem registrar os testes realizados e suas limitações.

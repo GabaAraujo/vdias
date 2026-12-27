@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../css/vdias-ds.css">
+<base target="_top">
+<title>V.DIAS | Central de Contratos</title>
+<link rel="stylesheet" href="../css/contrato.css">
+</head>
+<body class="vd-contrato">
+<main>
+<p class="vd-assinatura">V.DIAS</p>
+<h1>Central de contratos</h1>
+<small>Modelo 2026.12 · Missão 14.6.2</small>
+<p id="status" role="status">Validando acesso…</p>
+<section id="painel" hidden>
+  <p id="legenda">Corrija os dados pessoais na edição do aluno, o plano na Gestão comercial e os atendimentos em Gerenciar horários contratados.</p>
+  <div id="alertas" aria-live="polite"></div>
+  <div class="grid" id="quadros"></div>
+  <details open><summary>Condições especiais e início do vínculo</summary>
+    <label for="inicio">Data de início<input id="inicio" type="date"><small id="inicio-br"></small></label>
+    <label for="condicoes">Condições especiais<textarea id="condicoes" maxlength="1500" rows="3"></textarea></label>
+  </details>
+  <button id="save">Salvar início e condições</button>
+  <button id="preview">Conferir contrato completo</button>
+  <button id="emit" disabled>Registrar minuta conferida</button>
+  <button id="print" disabled>Imprimir / PDF</button>
+</section>
+<details id="historico" hidden><summary>Histórico de minutas</summary><div id="history"></div></details>
+<article id="doc" hidden></article>
+</main>
+<script src="../js/contrato.js"></script>
+</body>
+</html>

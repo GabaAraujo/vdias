@@ -1,0 +1,33 @@
+
+body:has(#screen-evolucao.active[data-vd-visao="ambos"]) main.app-viewport { width:100%; max-width:1260px; padding:18px clamp(12px,3vw,26px) 32px; }
+#screen-evolucao[data-vd-visao="ambos"] .nav-header { border-bottom:1px solid #2a2a2a; padding-bottom:12px; }
+#screen-evolucao[data-vd-visao="ambos"] .nav-title { font-size:clamp(20px,3vw,29px); }
+#screen-evolucao[data-vd-visao="ambos"] .vd13-grid { display:grid; align-items:start; gap:18px; }
+#screen-evolucao[data-vd-visao="ambos"] .vd13-principal { min-width:0; order:-1; }
+#screen-evolucao[data-vd-visao="ambos"] #vd-calendario-frequencia { min-width:0; }
+@media(min-width:930px) {
+ #screen-evolucao[data-vd-visao="ambos"] .vd13-grid { grid-template-columns:minmax(0,1.75fr) minmax(0,1fr); }
+}
+#vd13-relatorio h3 { font-size:19px; margin:0; color:#ffc93c; }
+.vd13-relatorio-topo { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-bottom:16px; }
+#vd13-sessao { width:100%; margin:4px 0 14px; }
+#vd13-feedback-atalho,.vd13-ver-treino { min-height:42px; padding:8px 12px; width:auto; }
+.vd13-ver-treino { margin-top:10px; }
+.vd437-emocao {display:flex;flex-wrap:wrap;gap:5px 12px;align-items:center;justify-content:space-between;background:#1a1915;border:1px solid #383427;border-left:3px solid #ffc93c;border-radius:9px;padding:10px 12px;margin-bottom:10px;line-height:1.4}
+.vd437-emocao span {color:#ffc93c;font-weight:600;font-size:13px}
+.vd437-emocao strong {color:#fff;font-size:16px}
+.vd437-emocao small {color:#ccc;font-size:13px}
+.vd13-resumo { display:grid; gap:8px; grid-template-columns:repeat(2,minmax(0,1fr)); margin-bottom:12px; }
+.vd13-resumo div { background:#1a1a1a; padding:12px 10px; border:1px solid #303030; border-radius:9px; }
+.vd13-resumo strong,.vd13-resumo span { display:block; }
+.vd13-resumo strong { font-size:22px; color:#ffc93c; }
+.vd13-resumo span { font-size:12px; color:#c3c3c3; }
+.vd13-tabela { overflow-x:auto; }
+.vd13-tabela table { width:100%; border-collapse:collapse; text-align:left; font-size:14px; }
+.vd13-tabela th,.vd13-tabela td { padding:10px 8px; border-bottom:1px solid #303030; vertical-align:top; }
+.vd13-tabela thead { color:#ffc93c; background:#191919; white-space:nowrap; }
+.vd13-tabela tbody th { min-width:126px; overflow-wrap:anywhere; }
+.vd13-tabela tbody td { min-width:48px; }
+.vd13-observacao { display:block; font-weight:400; color:#bcbcbc; margin-top:4px; white-space:pre-wrap; }
+.vd13-cargas > summary { cursor:pointer; color:#ffc93c; font-weight:700; }
+.vd13-cargas > div { margin-top:12px; }

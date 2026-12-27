@@ -1,0 +1,10 @@
+# Cópias e dumps já estão no projeto; não versionar lixo local.
+.DS_Store
+*.log
+.firebase/
+.claude/
+hosting/public/
+node_modules/
+__pycache__/
+*.pyc
+TOTVS Educacional _ Processo Seletivo Gustavo(1).html

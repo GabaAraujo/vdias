@@ -1,0 +1,15 @@
+
+/* V6: enquadramento sem distorção e prévia persistente. */
+#screen-avaliacao.active{animation:none}
+body:has(#screen-avaliacao.active) .app-viewport{max-width:1320px}
+#vd106-layout{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);align-items:start}
+#vd106-preview:not(.vd107-folded){position:sticky;top:8px;align-self:start;z-index:5}
+.vd110-frame{position:relative;min-width:0;background:#000;border-radius:8px;overflow:hidden}
+.vd110-scroll{height:clamp(200px,48vh,440px);overflow:hidden;overscroll-behavior:contain;--vd-zoom:1}
+.vd177-rotate{position:absolute;left:5px;top:5px;display:flex;gap:4px;z-index:2}.vd177-rotate button{background:#222;color:#ffc93c;border:1px solid #555;border-radius:4px;padding:5px 9px;cursor:pointer}.vd110-scroll:not(.vd-zoomed){touch-action:pan-y;cursor:grab}.vd110-scroll.vd-zoomed{overflow:auto;touch-action:pan-x pan-y}
+#screen-avaliacao .vd110-scroll canvas{display:block;width:calc(var(--vd-zoom)*100%)!important;height:calc(var(--vd-zoom)*100%)!important;max-width:none!important;max-height:none!important;object-fit:contain;margin:0!important;background:#000}
+#screen-avaliacao .vd110-scroll canvas[hidden]{display:none}
+.vd110-controls{position:absolute;top:5px;right:5px;display:flex;gap:4px;z-index:2}
+.vd110-controls button{background:#222;color:#ffd15a;border:1px solid #555;border-radius:5px;padding:5px 9px;cursor:pointer;min-width:30px;min-height:30px}
+#vd106-preview .vd106-note{margin:4px 0;font-size:11px}
+@media(max-width:760px){#vd106-layout{display:flex;flex-direction:column}#vd106-preview:not(.vd107-folded){top:0;width:100%;align-self:stretch;padding:7px}#vd106-preview .vd110-scroll{height:clamp(105px,25dvh,210px)}#vd106-preview select{padding:5px;min-height:30px;font-size:12px}#vd106-preview label{font-size:11px;margin-top:3px!important}#vd106-preview #vd106-status{margin:3px 0;font-size:10px}#vd106-preview .vd106-note{display:none}#vd106-preview .vd110-controls button{padding:3px 7px;min-height:26px}#vd106-preview .btn-outline-gold{padding:6px;font-size:11px;margin:3px 0}}

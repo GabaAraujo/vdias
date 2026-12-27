@@ -1,0 +1,14 @@
+
+#vd-capacidade{width:min(780px,calc(100% - 28px));max-height:calc(100vh - 28px);overflow:auto;box-sizing:border-box;padding:clamp(14px,3vw,25px);background:#171715;color:#f5f1e9;border:1px solid #53432c;border-radius:16px}
+#vd-capacidade::backdrop{background:#050505b5}
+#vd-capacidade header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+#vd-capacidade h2{margin:0;font-size:clamp(18px,3vw,25px)}
+#vd-capacidade button,#vd-capacidade a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:1px solid #695334;border-radius:8px;background:#2c2418;color:#f4cf89;font:inherit;font-size:13px;cursor:pointer}
+#vd-capacidade button:disabled{opacity:.55;cursor:wait}
+#vd-capacidade :is(a,button):focus-visible{outline:2px solid #f4cf89;outline-offset:2px}
+#vd-capacidade .capacidade-metricas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(195px,100%),1fr));gap:10px}
+#vd-capacidade section{min-width:0;padding:13px;background:#21201d;border:1px solid #38342d;border-radius:10px}
+#vd-capacidade h3{font-size:13px;color:#f4cf89;margin:0 0 10px}
+#vd-capacidade strong{font-size:17px}
+#vd-capacidade p{font-size:13px;color:#c4bfb4;line-height:1.5}
+#vd-capacidade progress{display:block;width:100%;margin-top:9px;accent-color:#efc56f}

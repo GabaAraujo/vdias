@@ -1,0 +1,24 @@
+
+/* Signature: seamless portrait layer, independent of content. */
+body:has(#screen-home.active) main.app-viewport{width:100%;max-width:none!important;padding:0!important}
+#screen-home .vdp-home{position:relative;isolation:isolate;max-width:none;min-height:calc(100svh - 40px);display:flex;align-items:center;justify-content:flex-start;padding:clamp(24px,5vw,80px);box-sizing:border-box;background:#080808;overflow:hidden}
+#screen-home .vdp-portrait{position:absolute;inset:0;margin:0;width:100%;height:100%;aspect-ratio:auto;z-index:0;pointer-events:none;overflow:hidden}
+#screen-home .vdp-portrait img{position:absolute;right:0;top:0;width:66%;height:100%;object-fit:cover;object-position:50% 0%;filter:saturate(.62) brightness(.88);-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 15%,#000 48%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 15%,#000 48%)}
+#screen-home .vdp-portrait:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#080808 0%,transparent 24%);pointer-events:none}
+#screen-home .vdp-copy{display:block;width:min(440px,48%);padding:0;position:relative;z-index:1}
+#screen-home .vdp-brand{margin-bottom:24px}
+#screen-home .vdp-actions{display:grid;gap:9px}
+#screen-home .vdp-actions .btn-outline-gold{background:rgba(8,8,8,.65)}
+#screen-home #vdmobile-help:not([hidden]){background:#141414;padding:14px;border-radius:10px}
+@media(max-width:700px){
+#screen-home .vdp-home{padding:16px 20px 12px;align-items:stretch;justify-content:flex-start}
+#screen-home .vdp-portrait img{width:100%;height:100%;object-fit:cover;object-position:center top;-webkit-mask-image:none;mask-image:none;filter:saturate(.62) brightness(.85)}
+#screen-home .vdp-portrait:after{background:linear-gradient(180deg,rgba(8,8,8,.7) 0%,transparent 20%,transparent 30%,rgba(8,8,8,.55) 46%,rgba(8,8,8,.96) 68%,#080808 88%)}
+#screen-home .vdp-copy{width:100%;display:flex;flex-direction:column;min-height:calc(100svh - 72px);padding:0}
+#screen-home .vdp-brand{margin:0;padding:0;order:0}
+#screen-home .vdp-message{margin-top:clamp(160px,29svh,300px);order:1;text-shadow:0 2px 8px #000}
+#screen-home .vdp-message h2{font-size:clamp(23px,6.5vw,31px)}
+#screen-home .vdp-actions{order:2;margin-top:4px}
+#screen-home .vdp-install{order:3}
+#screen-home .vdp-verse{order:4}
+}

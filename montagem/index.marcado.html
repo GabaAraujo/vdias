@@ -1,0 +1,1611 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>V.DIAS Painel</title>
+  <!--VDIAS_CSS:01-->
+<!--VDIAS_CSS:02-->
+<!--VDIAS_CSS:03-->
+<!--VDIAS_CSS:04-->
+<!--VDIAS_CSS:05-->
+<!--VDIAS_CSS:06-->
+<!--VDIAS_CSS:07-->
+<!--VDIAS_CSS:08-->
+<!--VDIAS_CSS:09-->
+<!--VDIAS_CSS:10-->
+<!--VDIAS_CSS:11-->
+<!--VDIAS_CSS:12-->
+<!--VDIAS_CSS:13-->
+<!--VDIAS_CSS:14-->
+<!--VDIAS_CSS:15-->
+
+<!--VDIAS_CSS:16-->
+<!--VDIAS_CSS:17-->
+<!--VDIAS_CSS:18--><!--VDIAS_CSS:19-->
+<!--VDIAS_CSS:20-->
+<!--VDIAS_CSS:21-->
+
+<!--VDIAS_CSS:22-->
+<!--VDIAS_CSS:23-->
+<!--VDIAS_CSS:24-->
+<!--VDIAS_CSS:25-->
+<!--VDIAS_CSS:26-->
+<!--VDIAS_CSS:27-->
+<!--VDIAS_CSS:28-->
+<!--VDIAS_CSS:29-->
+<!--VDIAS_CSS:30-->
+<!--VDIAS_CSS:31-->
+<!--VDIAS_CSS:32--><!--VDIAS_CSS:33--><!--VDIAS_CSS:34--><!--VDIAS_CSS:35--><!--VDIAS_CSS:36--><!--VDIAS_CSS:37--><!--VDIAS_CSS:38-->
+<!--VDIAS_CSS:39-->
+<!--VDIAS_CSS:40--></head>
+<body>
+  <div id="loading-spinner" title="Carregando...">
+    <svg class="loader-estrela" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M50 8
+               L57.5 33.5
+               L84 33.5
+               L62.5 49.5
+               L70.5 75
+               L50 59.5
+               L29.5 75
+               L37.5 49.5
+               L16 33.5
+               L42.5 33.5 Z"
+            fill="none"
+            stroke="#FFC93C"
+            stroke-width="4"
+            stroke-linejoin="round"/>
+      <circle cx="50" cy="8" r="4.5" fill="#FFC93C"/>
+      <circle cx="84" cy="33.5" r="4.5" fill="#FFC93C"/>
+      <circle cx="70.5" cy="75" r="4.5" fill="#FFC93C"/>
+      <circle cx="29.5" cy="75" r="4.5" fill="#FFC93C"/>
+      <circle cx="16" cy="33.5" r="4.5" fill="#FFC93C"/>
+    </svg>
+    <div class="loader-coach">COACH</div>
+    <div class="loader-marca">V.DIAS</div>
+    <div class="loader-sub">Carregando</div>
+  </div>
+  <div id="toast-container"></div>
+  <main class="app-viewport">
+    <section id="screen-home" class="screen active">
+<div class="vdp-home"><div class="vdp-copy"><header class="vdp-brand"><svg width="52" height="42" viewBox="0 0 100 80" aria-hidden="true"><path d="M5 8 L28 65 L51 8 M59 8 H70 C105 8 105 65 70 65 H59 V25" fill="none" stroke="currentColor" stroke-width="6"/></svg><h1>V.DIAS</h1><p>PERFORMANCE &amp; PROPÓSITO</p></header>
+<div class="vdp-message"><p class="vdp-kicker">O SEU PRÓXIMO NÍVEL COMEÇA AQUI</p><h2>Disciplina no corpo.<br>Força na mente.<br><span>Propósito na vida.</span></h2><p class="vdp-intro">Não treinamos apenas para transformar o físico. Treinamos para desenvolver quem somos.</p></div>
+<div class="vdp-actions"><button type="button" class="btn-gold" id="btn-goto-aluno">MINHA EVOLUÇÃO <small>Área exclusiva do aluno</small></button><button type="button" class="btn-outline-gold" id="btn-goto-coach">ÁREA DO TREINADOR</button></div>
+<div class="vd-card vdp-install" style="margin-top:14px;text-align:center">
+<button type="button" class="btn-outline-gold" id="vdmobile-open" aria-expanded="false" aria-controls="vdmobile-help">INSTALAR V.DIAS NO CELULAR</button>
+<div id="vdmobile-help" hidden style="text-align:left;margin-top:12px;font-size:13px;line-height:1.6">
+<div style="display:flex;align-items:center;gap:12px;margin-bottom:12px"><svg width="52" height="52" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#111"/><rect x="3" y="3" width="94" height="94" rx="19" fill="none" stroke="#FFC93C" stroke-width="2"/><text x="50" y="55" text-anchor="middle" font-size="21" font-weight="bold" fill="#FFC93C">V.DIAS</text><text x="50" y="73" text-anchor="middle" font-size="9" fill="#fff">TRAINING</text></svg><strong>V.DIAS MOBILE</strong></div>
+<p id="vdmobile-guide"></p><p>Abra o endereço oficial diretamente no navegador, fora do WhatsApp ou Instagram. A opção e o ícone dependem do navegador.</p>
+<a class="btn-outline-gold" style="display:block;text-align:center;text-decoration:none;padding:10px" href="https://script.google.com/macros/s/AKfycbzDB1dZZTJ-FduOa_WR4r701coBQfjfj1zQYB-LFj1GtJ2Vu40YGuBaax1SvBtUzfvwkg/exec" target="_blank" rel="noopener noreferrer">ABRIR LINK OFICIAL</a>
+<label for="vdmobile-url" style="display:block;margin-top:10px">Endereço para copiar e compartilhar</label><input id="vdmobile-url" class="vd-input" readonly value="https://script.google.com/macros/s/AKfycbzDB1dZZTJ-FduOa_WR4r701coBQfjfj1zQYB-LFj1GtJ2Vu40YGuBaax1SvBtUzfvwkg/exec" style="width:100%;box-sizing:border-box;font-size:16px">
+<button type="button" class="btn-outline-gold" id="vdmobile-copy" style="margin-top:8px">COPIAR LINK</button><p id="vdmobile-status" role="status" style="margin:6px 0"></p>
+<p style="color:var(--text-muted,#999)">Acesso pela tela inicial; requer internet. Não é necessário baixar pelas lojas.</p></div></div>
+<blockquote class="vdp-verse">“Tudo quanto fizerdes, fazei-o de todo o coração, como para o Senhor.”<cite>COLOSSENSES 3:23</cite></blockquote></div><figure class="vdp-portrait"><img src="data:image/webp;base64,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" width="640" height="850" decoding="async" alt="Retrato profissional do treinador V.DIAS"><figcaption>V.DIAS <span>Treinamento físico personalizado</span></figcaption></figure></div></section>
+
+    <section id="screen-aluno-login" class="screen">
+      <div class="nav-header">
+        <button type="button" class="btn-ghost-sm btn-back" data-target="screen-home">← Voltar</button>
+      </div>
+      <div class="vd-card" style="margin-top: 10px;">
+        <h2 style="font-size: 20px; font-weight: 700; margin: 0 0 6px 0; color: #F5F5F5;">Acessar meu treino</h2>
+        <p style="font-size: 13px; color: #9A9A9A; margin: 0 0 18px 0;">Digite o código de acesso fornecido pelo seu treinador.</p>
+        <form id="form-aluno-login">
+          <div class="form-group">
+            <label class="form-label" for="aluno-codigo-input">Código do aluno</label>
+            <input type="text" id="aluno-codigo-input" class="vd-input input-code"
+              placeholder="VD-XXXXXXXX" maxlength="32" required
+              autocomplete="off" spellcheck="false">
+          </div>
+          <div id="aluno-login-error" style="color: #FF6B6B; font-size: 13px; margin-bottom: 12px; display: none;"></div>
+          <button type="submit" class="btn-gold" id="btn-aluno-entrar">ENTRAR</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="screen-onboarding" class="screen">
+      <div style="text-align: center; padding: 20px 0 24px;">
+        <h1 class="vd-brand-title" style="font-size: 30px;">Bem-vindo</h1>
+        <div class="vd-subtitle" style="margin-bottom: 0;">Vamos alinhar como usar o app</div>
+      </div>
+
+      <div class="vd-card" style="border-left: 3px solid #FFC93C;">
+        <div style="display: flex; gap: 12px; align-items: flex-start;">
+          <div style="font-size: 22px; line-height: 1;">✅</div>
+          <div>
+            <div style="font-weight: 700; font-size: 15px; color: #F5F5F5; margin-bottom: 4px;">Marque o que você fez</div>
+            <div style="font-size: 13px; color: #9A9A9A; line-height: 1.55;">
+              Depois de cada exercício, toque em <b style="color:#F5F5F5;">Feito</b> e registre a carga que usou.
+              Só o que estiver marcado será salvo no seu histórico.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="vd-card" style="border-left: 3px solid #4A9EFF;">
+        <div style="display: flex; gap: 12px; align-items: flex-start;">
+          <div style="font-size: 22px; line-height: 1;">🎯</div>
+          <div>
+            <div style="font-weight: 700; font-size: 15px; color: #F5F5F5; margin-bottom: 4px;">Diga o quão difícil foi</div>
+            <div style="font-size: 13px; color: #9A9A9A; line-height: 1.55;">
+              No campo <b style="color:#F5F5F5;">Seu esforço</b>, informe de 1 a 10 como você sentiu o esforço: 1–3 leve, 4–6 moderado, 7–8 difícil, 9 quase máximo e 10 máximo.
+              Isso me ajuda a ajustar sua carga na próxima semana.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="vd-card" style="border-left: 3px solid #3DDC84;">
+        <div style="display: flex; gap: 12px; align-items: flex-start;">
+          <div style="font-size: 22px; line-height: 1;">📈</div>
+          <div>
+            <div style="font-weight: 700; font-size: 15px; color: #F5F5F5; margin-bottom: 4px;">Acompanhe sua evolução</div>
+            <div style="font-size: 13px; color: #9A9A9A; line-height: 1.55;">
+              O botão <b style="color:#F5F5F5;">Ver minha evolução</b> mostra o quanto você já progrediu
+              em cada exercício desde o primeiro treino.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="vd-card" style="border-left: 3px solid #C77DFF;">
+        <div style="display: flex; gap: 12px; align-items: flex-start;">
+          <div style="font-size: 22px; line-height: 1;">⏱️</div>
+          <div>
+            <div style="font-weight: 700; font-size: 15px; color: #F5F5F5; margin-bottom: 4px;">Use o descanso</div>
+            <div style="font-size: 13px; color: #9A9A9A; line-height: 1.55;">
+              Cada exercício tem um cronômetro de descanso. Toque em
+              <b style="color:#F5F5F5;">Iniciar descanso</b> entre as séries e ele conta as séries para você.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top: 20px;">
+        <button type="button" class="btn-gold" id="btn-onboarding-entendi">ENTENDI, VAMOS TREINAR</button>
+      </div>
+
+      <div class="vd-card" style="border-left: 3px solid #4A9EFF; margin-top: 16px;">
+        <div style="font-size: 13px; font-weight: 700; color: #4A9EFF; margin-bottom: 6px;">
+          Guarde este link
+        </div>
+        <div style="font-size: 12px; line-height: 1.6; color: #9A9A9A;">
+          Adicione este app aos favoritos do seu navegador. É por ele que você acessa seu treino todos os dias.
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 16px;">
+        <span style="font-size: 11px; color: #666; line-height: 1.5;">
+          Qualquer dúvida, fale comigo no WhatsApp pelo botão no rodapé.
+        </span>
+      </div>
+    </section>
+    <section id="screen-aluno-plano" class="screen">
+      <div class="vd83-brand">V.DIAS</div>
+      <div class="nav-header">
+        <div>
+          <div id="plano-aluno-nome" style="font-weight: 700; font-size: 16px; color: #F5F5F5;">Aluno</div>
+          <div id="plano-aluno-codigo" class="mono-code" style="font-size: 13px;">VD-XXXX</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;flex-shrink:0;">
+          <button type="button" class="btn-icon-circle" id="btn-aluno-recarregar" title="Recarregar treino" aria-label="Recarregar treino" style="color:#FFC93C;border-color:#806B32;font-size:22px;">↻</button>
+          <button type="button" class="btn-ghost-sm" id="btn-aluno-sair" style="color: #FF6B6B;">Sair</button>
+        </div>
+      </div>
+
+      <div class="vd83-layout"><nav class="vd83-nav" aria-label="Navegação do aluno"><button type="button" onclick="vd83Ir('screen-aluno-plano')"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M3 10l9-7 9 7v11h-7v-7h-4v7H3z"/></svg>Início</button><button type="button" onclick="vd83Ir('vd83-treinos')"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M6 5v14M3 8v8M18 5v14M21 8v8M6 12h12"/></svg>Treinos</button><button type="button" onclick="vd834Abrir(false)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M3 5h18v14H3zM3 10h18M7 15h4"/></svg>Pagamentos</button><button type="button" onclick="vd833Aluno('perfil')"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21q0-7 8-7t8 7"/></svg>Perfil</button></nav><div>
+      <div id="vd83-home"><div class="vd45-hero">
+<div id="aluno-proximo-treino" style="display: none"><span class="vd45-label">PRÓXIMO TREINO</span><span id="proximo-treino-valor"></span></div>
+<div class="vd45-actions"><button type="button" id="btn-proximo-treino"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M6 5v14M3 8v8M18 5v14M21 8v8M6 12h12"/></svg>Acessar treino</button><button type="button" id="vd45-dieta" onclick="vd44Abrir()"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M3 3v5q0 4 4 4t4-4V3M7 3v18M20 3q-5 2-5 11h5M20 3v18"/></svg>Acessar dieta</button></div>
+</div>
+<div id="vd95-aluno" class="vd-card" style="display:none" aria-live="polite"></div>
+      <h2 class="vd45-head">Atalhos</h2>
+<div class="vd83-grid">
+<button type="button" class="vd83-tile" onclick="vd83Ir('vd83-treinos')" style="--idcor:#f4c05d"><span class="vd45-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M6 5v14M3 8v8M18 5v14M21 8v8M6 12h12"/></svg></span>Meus treinos<small>Planejamento completo</small></button>
+<button type="button" class="vd83-tile" onclick="document.getElementById('btn-aluno-ver-evolucao').click()" style="--idcor:#62d9bb"><span class="vd45-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M3 18l6-7 4 4 8-10M14 5h7v7"/></svg></span>Minha evolução<small>Histórico e resultados</small></button>
+<button type="button" class="vd83-tile" onclick="vd832Abrir()" style="--idcor:#b59aff"><span class="vd45-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M9 4H5v17h14V4h-4M9 2h6v5H9zM8 14h2l2-4 2 7 1-3h2"/></svg></span>Avaliações físicas<small>Resultados e histórico</small></button>
+<button type="button" class="vd83-tile" onclick="vd83AbrirFrequencia()" style="--idcor:#6cbaff"><span class="vd45-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3a9 9 0 1 0 9 9M12 7a5 5 0 1 0 5 5M12 12l9-9M17 4v3h3"/></svg></span>Frequência<small>Meta semanal e registros</small></button>
+<button type="button" class="vd83-tile" onclick="vd833Aluno('orientacoes')" style="--idcor:#f19984"><span class="vd45-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg></span>Orientações<small>Recomendações do treinador</small></button>
+<button class="vd83-tile" id="vd09-abrir" type="button" style="--idcor:#efafda"><span class="vd45-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M4 3h16v18H4zM8 8h8M8 12h8M8 16h4"/></svg></span>Meu plano<small>Horários, pagamentos e contrato</small></button>
+<button class="vd83-tile" id="vd1463-cal-aluno" type="button" style="--idcor:#f7cc69"><span class="vd45-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M3 5h18v16H3zM7 3v4M17 3v4M3 10h18M8 15h2M14 15h2"/></svg></span>Calendário e avisos<small>Agenda e comunicados</small></button>
+<a class="vd83-tile" href="https://wa.me/5531989445509?text=Ol%C3%A1%2C%20Treinador%20Dias!%20Preciso%20de%20ajuda%20com%20meu%20treino." target="_blank" rel="noopener noreferrer" style="--idcor:#6adb90"><span class="vd45-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M4 17a9 9 0 1 1 4 3l-5 1zM8 8q1 7 8 8"/></svg></span>Falar com meu treinador<small>WhatsApp</small></a></div></div><div id="vd83-workout" hidden><p id="vd4-sync-status" role="status" aria-live="polite" style="margin:5px 0;font-size:12px"></p><h2 id="vd83-treinos" style="font-size:18px;color:#e2bd70;scroll-margin-top:16px">Meus treinos</h2><div class="selector-grid">
+        <div>
+          <label class="form-label" for="select-semana-aluno">Semana</label>
+          <select id="select-semana-aluno" class="vd-select"></select>
+        </div>
+        <div>
+          <label class="form-label" for="select-sessao-aluno">Sessão</label>
+          <select id="select-sessao-aluno" class="vd-select"></select>
+        </div>
+      </div>
+      <div id="aluno-progresso-wrap" class="vd-card" style="display:none">
+        <strong id="aluno-progresso-sessao">Progresso da sessão</strong>
+        <p id="aluno-progresso-texto" style="font-size:13px;margin:6px 0"></p>
+        <div id="aluno-progresso-trilho" role="progressbar" aria-label="Exercícios feitos na sessão" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" style="height:5px;background:#303030;border-radius:4px;overflow:hidden">
+          <div id="aluno-progresso-barra" style="height:100%;width:0;background:#ffc93c;border-radius:4px"></div>
+        </div>
+        <p id="aluno-progresso-pendentes" role="status" hidden style="font-size:12px;color:#ffc93c;margin:6px 0 0"></p>
+      </div>
+      <button type="button" class="btn-outline-gold" id="vd-treino-iniciar-manual" hidden>Começar esta sessão</button>
+      <div id="aluno-exercicios-list"></div>
+      <div style="display:none;">
+        <button type="button" class="btn-outline-gold" id="btn-aluno-ver-evolucao">VER MINHA EVOLUÇÃO</button>
+      </div>
+      <div class="sticky-bottom-action">
+        <button type="button" class="btn-gold" id="btn-salvar-treino">SALVAR TREINO EXECUTADO</button>
+      </div>
+    </div></div></div>
+    </section>
+
+    <section id="screen-coach-pin" class="screen">
+<div class="vdp-coach"><img data-vdp-src="data:image/webp;base64,UklGRpgjAABXRUJQVlA4IIwjAABwvACdASosAZABPnU4l0ikoyIwJXM6mgAOiWNu31eGrg/7MSyJV1+n58HHfhl9a0xMgL497b0o/1L/cewz0FfM3+3/rG/8r1xf5nzQOtm9ADpiP8Hv/+pPs9OjC1uApCHca6CHiLXxqAn6I9JbSe9j+wr+v5JDLgCOhl3oz//yyMHuYe/d9QopKUAHruiGSZb+PzK29f8qmGgnoqvqStcPbayhvtHReg4rPmljSeC+VPREAX2TPOn2K4/w7G+h7b9ve/A2762hQKqePYJTDeZF//3CtMja/KYWDYuQVTOovx+c1WlUYzI75o16LfVc6tVh5ilerQtborUNxESLv2C5tiD9xKetLgI1GJWAhjq1EOiYwcL6vwycqKUkRo+LfVWVZJturlH9A53vIs+dwWpNg5wY2ebUrTzcxzASj8WjzaVDK3CRw86axd/Q47VpK2tKQUsWCCXc9Q5JiWhP8RqztP5WxfOikit1nNt//jwbM0LJIH3Q2S62q0xEMYjTvbLwLQwqZ11s444czWmqqJRv3UHMe+mc0H//90LVNBn2Krmo+zASj5jzPjq0UcboShXf9aLvDwpIaf/Q1ElMUS2FvcYw83Dm2cjlu8dTDsUPYZr49/8HWVLxNyV2E3xAWggSuGaRE/P6Mpk2XH/gDpRjTcVJjrLlsRn3vnmbtxSseVjlVSuWd7Y5/ShxFuUJhwdkQocV7AQXu2PZRKMJMu45EALwWR59TU9gmdg3jqw75+1ZnqRodoKOl895M3GzYIo+9FX9BpsiMSW+c5PSH6SMg8vITtuJ7W04KCibd/wNtUf38YZZRLUsowbXCwP1PhX9Ev2tGLrJ6+FCxAwCeuFiD03ZCiQdFs6cUb6rsBngr8El1RRWF2EO0LP/PrnHk/wpr3Vk9EZXqDSz6swhWIglFSfjJsI6eLXCqTiVtZ/e8zIWxeprwtZKKyfBXLnaM4LfLkqGVw6Lsbfeng7NPGjavnUWy4rFRpI43KfdL+/UjwNqj/N4PTAXXkjufWj1QPg0lVBbN3wrPH4r9S705OZHebswc/SGGmJq9vVADkce+uarprbUy6YYfB6j7V4dnepcpyI92tWyws+4LHyvneKCGc4VHP+Fm3XIO/iooQLg3UPvzKXWoJGJusIctptOry0kUwrPkRPpMEz8RdhGfUIHYsfgEplOCQEz0MGCUYprJ/fOut/LAjj6gxKwQjAGLT0aHzpeKXNzEBalK1/hszkDs5vbGelNSrPjeQHtWNiY8whmL85I6cAvmjK75F0LO5LPdDfG/OovABBEF60aUKjr8ZvtBLiTTELw77I0snuUv1k0FF4Z4KlrqkMmEyALEB9XXoKqwVQ1Z03ifIJHSbIRyIco5SvsNJR+hDoatem30VD3Vbj5mQWupXfUfFpdnfKXKDVGwKSYk7a/Kj8VQ+jNHKeufqOPrilgqeEV8o5d3yv5rn7rOXQllazbSJitrf56JgX5wp97dy7//lAOufllnNgT7FmAi5FHI8XPi92dN6Cq1OP1nT70uLQed5CBM8azU5zd4lYA88rmMOAgJUAtgo6+6ssg2a1xtHn4S/8ijIS+wrFlcI+UyT2I1FZDgxT5Zft6ih6sgFK+cZdFbSch0XO5aiQiY1nAZnLTRa4jUaNyxOdOsrJOyfCv7XskRI6KT1nkLRe5SgbdnW3Pdujp7GUWqbZfDdLG7ZVCq/0iGF8aqRHBcPq0pw/IRuwQB7i8vn0nQlZYCWvFM5r6hldgqYe/h7N+4oluDlPKjn4m9LkPikdj2rzetyFdFWwcRWZ2zG7oV4ikY6LIjVQXnVbQmduKx0ehNWrzYLkblWD93iq/6hLej8R9/ZRRaBfFjvtR3eiFPWyF7oo4Ut8sBpSjzFuHw9Bvhl1FMp11A4XDG98Gj/9hh3LpRHyz1roBakWtktbSEMiYdCiPiwu+CzlZSPrgyxhyKtND+ixQQoyTCpGsHnGBrTKNUtjqgYTw7PxWYDVhN1te1S4+a4d/YRb7M44c6ntlWNCIrz4AAP78rREgONSBmLv9X9wu32Xy4BT6/Q3+lnSig65CBIxanMkIICnuYoiwUup4fZ7L6noVTPA5m2G1bYJ/O+p131oqfnRVMKEpg7splVfvj7x+UGG25myz4ss+R4TRkeSVPmoieM0BTIfrHuCVyRMFpr5TgcCOynAn+Yy6l5blHUan+jF4zn4YC/nwFAl8QWaXtCWJsZTB44ATaEP5jvWmB3chEn2/2STT4xHzUVErEomke7Plr10mSWQyF9V2e1XW2X0jv01NJ5NblCfNh0dkQxVOXMKgYcN+4zAuYJlR3Mr6KWno9634ezvSX6Dm/bslG+mFeaTmJzSINFSwr0UDMcCvj4qoISTgEvezBszoZ4QLVszHiQypYOV+lIflXCRJ6nVRZVjZAcJnZgAAALY2jT62EBtGD7PZSMsW1JXVGsB60GD5wTikSyqjV8oDkDl/ml4wr1kK2iYn1BoqPzBfpV8rAt5/DVQxXlEzTSfjxxWVmsfgTqigcBrInmmo8dc9RMWiZ5DsDxSk7nkTM/cNMIcx/Rcto/oU5MzOeSCPLvOjzeK1PPyeThlxQViAew46sgTmwv98QGL6A/pYDEMgXH8HugvqzfXh+9Qgcnlplyke+Eo1suiZvSv9VbbCynLF66wX0P/mSpF1aWS1vooS6XzBTVyva13to2v/tKbWmjA2HxIYgSDP6bGlKuZ6FQgs7IsVg3Z2Nuvto8eTxfRVjdNa8nhhD8Tx96eouCwkdgGjXyfSy/bwxu31bl5JXFs70ewy0yDK26rmxx28VCMjyQ03FgrqmvzdwC0MQ8M+REHo1zJ+EtE4UDWre7LPNAz7BP+zt4WsesNMJIaqlpsZEEDQszHLuKTQoMTVdkS3UER2cyTqAxD+zoAPSP8+9l5EbMV8nhTEGi7LTyjLH8qHXaWVdonIUJR2POcgoKF/+AfzExaVqul2g6ns6Af33ajAfBtkA6XdgH/SnmIiTfPe8c5QpDNYtEsJcM8fDDWgSrKilr2AUnnXRESPiUsnIdPsvew/N7EVFS7B1AuE2uQHGQoz0nuUxMAXKc8hNlL+mXYHxOwZ8R/5EifzBw/h1IrZi5Zi7yNuwls6BPC5ySskhavmeUIpgwZCvJNth9gbDYIJP2P0XYY48vUHI2mYR3Q/fY3BaWonEuZFLi3J4YdYRAlgR4+AdnBBVZa5XadBqk/j/aBt4gZ/NROtO7wLJT11478RihyADnALdrgXOHRAFeX5xhKA23C9viYEU80bXRJGAYprgbqOxdLhH46y2H92iPPfZuIhxdmzs7h+aGBYyqXh7crSlhovLxXhL/rNi5trnRWzP7gfZcOFticytUHtANrP/NgG3Wx513NF2fU0Ya0gxDvQ8k52hCrmXLFnfutlCJMy9t0LS12GJI7kbDiUfnfmY6VlwOPVHFAEf1AkC29Xrz6iSLkkNHGHbYlmFcqSp1gdpHiYVtIHnoQVgeIdxoakjU8g/gtXmauT2ZxTV11EibtsUwyTiT3WbVklCNpQ4MVnlw1wXR6BLrrvlJIADThhXPgxHfdMM0WTfZzHJcf6tW33/v/pCe1WIVCMkQ514zYtzIW2xgWiofOIiqMXxbJrEhIWeTV/4bP1xcSkXc8HDIY8vKopCDpDPos7tBpRIWurNy8R5sOiVy9fPGiYBzfjULw6HC+cFYNu371hbRAtN7szAb6NB4VYduy6eqCNqsSKDEUaaJyDODlqjjhYoUrOiqF5AUBGXBo4PlRBN30rV71i/4iJHwfo8ocDoGx9ZcYfI4FM+8xhB0WWA6fG5G+mHCDPgh6/CJBGn2FkJaXRM4VD13WYouo65SCx4gpp5MAVnWrLakWOTtTPEYg29kLjb/2yv9oKMoY9ugYb7QU8AcyvMINvdOAc0WIPxXvDnMzjzRigZkZROxpR3HToaKPRON9OxV3hvNh+C09K/tFcxlOhVrxrp90SEWRz1HJLxRl0TPlIeWbzohS0glCBePRf/T5UTkUo8pC1/zwETLANKrsWJQskwsnSclG+ipq+Itf8rMXdsxnW7eWeZB3+i8oUAL3wzKFzuw8q5DdItzxkej6hh5Ei4UF6i8YdftQbIaIls0ywuwKvFkX7tHMG8GU4QTYnolUosoeUe6cJzYvPVx7No5BLaX0Mive/KSU7nIQFwSZLsI5/F1+9SpdN0cli5XMjbINWq9GPCSW/bKwYn9WK7BrYfJ6XWZbIFeCkVMWqFUszTA/KBPLCr/nuiSdHQcO3PwPhlXnxRXnqTNzz01KqGRw9JzXVI2gltwYOJC571VbLVFBfvjBmeEO1UtPI3v5sBWYQRxr2d/7J6pH3ynHxcp1Iwx7S6ou3k3E86u3JNpbwystKhcb/T98qEdi1HO7ZLRs5G1EgwO7UHWVH3Sf66D+PyDOKFnMQbM9oU7c5Wao7I77oehll4MS8phT/ZQYlZkN7KDtE6gqqowedNf8vrskiKKC5lj4DffZfqx6KajnSNMLu8Yxd12fbO3Ic2Wk0bHeEar1eL70WFNuYAJ9HAJNTEQi3sOTTmgLjV2t8UXAJcgQQIRWfJ0jlf1Y9/Vk8riwIZHLSbKJxcC6R7oOFZWr6BB+oNDIh1fGcLpfvRJBB5ASBY0RLxRXM+3buZh45Y2tW7Ae4JnBqdFYyXOlZbZrRhZdrOpJWEQXI43KHWUzhlZa/nvkrDo7hljASJnSElZziLb5larPfy6uLqE8730J7i1lELG8vonVaLVcZJwPRL9cebrPAGq895eHFNPCz5X7e0jksYI3A0EGxhTWh9OTtXocNd1p05Sh66rR0S5GZJ8zcOkaYhWhVTvWJ0s3oPuBtFPUCrFXq+tQw8P9oaizQmSkV8fKokh5aojhJW4ZlY52YSZ3NzLb6gEVZS1fsOpO6rxb9eg79rAY6xKPfdfcHvz0+bnZC/Q1u/AeCj2BsopFxtvnoBe9CKtduwhTVA8BtASdQ/BjC6mUtKmW0iuTEbs+o5DLFaC3V+YMeEUoOVYqCgd0lE9O2HwpFriE0N+OQronrZvhUXMaJoDigDfwXYOjbPmmMSMmArTGPiQOX3narXeIJzLoWqtfckUJ3TJGVvtZbcj0VCCB07F/XQbxCtGBq4GrRSdxQn9ia6wgGj4TUzj09bIX3WMd8l7BGZf93ogr7Seu1EQ8W600/5JruF33om3kn9sX9CmSDHVpynWhx6xpWSieBVH4/7x7+759miZ2DeCCkztrU+XPsXgNqUhlRCz/liU2RVmftwJpzbHWu5TE7h0Z/n5eHMd4huYpQlJx75dFfSv6CUutFWBI8lapzyKr4Od6Q6580uaN0/kAC5yQZFXJco2Fiu61LQr1xykyj4LepaZwSu7S5GN73nA/LpEUkJMPMMCxCPqXQqLTWJ5waY36rjEY6yQ3wgevDuMgWmTzqAzO3W080drPPkArO9EKT3oO+Vx+zWqYrwx4oMfUBMKBeiejsZjqoiPSFKupyuv16W0HEDSlVFkwNriHlgrQ3iLbtROr1deN0QOjZg9eEil9VHnURaKQ8NCLZH6Kw/h5eY1hi79mOJqX2/Y+iVAFIp9+puIhrijzxy6+Js1tRDtEds3KD2QPI4C7/xByIb2rq9Yh/fIHGW0wciV3e6dZpdMzyLKSSnIbElY89gVXJ5SINjZXUhz7VKkls0f7Q6spHBXDF2AJF6z6RGY9yHcExI+isEOGmcSsVCrzn1A84EL6do0gEYmCKDVSl2SU5MfX6E5WuGQXcwXef0g5xWFns3r+kEoQwwpQFZEWPN4zy8+smckMmwAlbFZ2DjnW0pJ7kVWbmxdk/mz/2U12UUA8jL20diXAfKMwizwm4Xh/qbApAxx72PwCu9rnKxpExqYj+fGIFlHwpG1sV/PLWaTKzQyAkTNKbUk4RCiB6ST0ZLohk5BJLScnNFgIa8kEbYbdn1yUhHKQ2E6JLFxTLO0FsPtv8/fqi/kwYcIVCSc1/+Q3S6q1v6g7oRs/YBGMjO1ObmsfE2go3n9bBryyxmypxcK7IaPk0hkFFCfwvB/B/N9g9IhYOY81iWSU0M4V7arwgHN09S+myUL/ss4572e3m5z0D9493TyCK3ZTBaWNQi8q6kd17Zemnh2uv1s8CEOq9+y+VJ9kaqzUc5/budhLCaG8jm44D89dg7sRdj78AmTZanmrPCbw4+bc3TkOdVnbgUXZFDrhp98DKIehiB77Sh9P482paYw8NB4eV+NMO2Vxpu0sJkqrTYdjUu97p9M4cTSozk4/6fy8ccBU4iAL5NlrRVZE2Un1+sB4Z8wqcxxEwc3hz29t87fqzcJZXPFJk1b3NebR5D/2453nvtOfXJjiox9Z8qUA+sqna1N3X62MiEiMPn9XCuuPNeyLbSc0oVsZWM43QQj9jsA96bpY0ASz+giyTrGusqWZg9DxdyZtBVFrf7tOpXrFH9qe/j6TgfJuN79PdxeAl6w3+4MuDM/MN4CIjf81TZdKXFgkTsZqCkGzv/01TjxC83stjSPphEJ2WcaieGuOu1M/X+UzwrnSlLfAplwTDzsY1Oiue504blJCpL+K5ySz/HrDI3+i/DYhWtE4JQ1b83GMkq015DSXT/P3TMpTYHJcoBKlu8N45V1NLgFImfcBs0X0knmgQsjThtHi2f/zqtpivmRPRe8lHCORngAflTYYkNoRPXzG2JnCWYCWM3uebv2tDkzk/IgznjIcztj9QEldnDrUblY3KE75quhj+6AO9beE3q6KHZH9lvnJsdGj112dKxM6mZ0xrSrd1qXn7QSCfjLI70a1dL5LjhkTPzBtCX5ukcqmtQZWFdamJGAlcqyF0x2mKGk0FqpVOdi3wj8WJCQuldKpYydCzlS5+/Svystn4QAGZrELZQqy4LqgT+BPeJapIumKmFkFBc+1NHkT0hFSa2qQ0zle6RGHqzYBMs9DjgRj6Ue5cqFstIXQMOw/zK1njkj1bL7UeODr7g+ppHOSDiirNVuRX5RHQcb8Arvzhk67Rdt1f7cGuXEq8wVUQBDjuGcHn4FV3x+X/l/gdXFHgykjwe75jRPXq8f+3jvXLMO4rl6NUtQnVt3vKh+iN+EOlOK7NYsrajs2PAlCj5iA5fwbSncQX08vZ2sn/HPcQO9kyG509gKXYBlGBgQGsYioJnT/RR8x9ujrPWzqkO9kX+2E2vuqG68VbJDXCW9GWh43j3UweGDiJhp+ef7em2NihNBkjsWfIvSmCQ9cah8mOP1sr6re2r8awbR3FwtR+COkd1Q48l6lhP8Fj3tWBthzLv9cGnIjjtrsVjY3hQNsGSxqGIlZy9GnhmeISpzK5bHJ+lJ3Mnii02ntlEnRW4kJAANpXAKBgz/xQIrGqoHOvh0RC47WRmqrgslNLp4JIn3Qg5WsUle+GzkiXjedkIMQbQagf4YnQmgLNtImGkCEVp9SHurVZESjypU2LQUypr2KAAFW1+us2j8tCA4GIl7q0ieo1zqKh9gOKAo4u1IfDnLaVBfWyLGTsjuY7hjHzb3uoKRr2Dpvz9TGE5ypwo54MTOlcE4LxNrFMJVWqBwh1UFp36zsO0y6ohZ1sjetlWZCgMb2Ns/0AVBKCDU9SWxW+mkEoUPdcoOvte7R4dElJbyHE1sBdN5AKRO9Wb7W8AlmAfV9iMz+OrwvsAErn5/3KeClsP1X8YX1RZ9esvpEtlI9RtU1VSLPmae6lY+jPmrouI5hZCR/4xlk929JPpj91BUpCQwmOsPlA+kgSATc6bIaZuJShnXx3Hric43X/k1ii9UL/eK07h2CpPoCR/9OGPGSBFsxWepq3Tpvj4ICDfTbjmrNEuRf5+NHYq6jTDer8RBGWuaPtxicv4rWOW12jjK8xW4M4Fcn8KJQtvNbM0eVgpyENMxJ+kT4L2mT8LYl4yjcKTRmrKPyJov0cVn3elAeqbUcvIwXsVfaHrneYTIqZ6ugtmfd6l+PLAZisxCxYZMXDA4GQbMY9KgVZuUJ0RHOmO2o0aBgZHzA01wAznR1jwNH9XPEy7dRmGGEl6TXD+ZWKuz83jAhJftFQ5hfHSxfXFTwqh+e1r+3RSG2rPXLPMBNi1IdtyoVIfP1zatflQ8D0DQAWr7ulcKOJt51WrzmLG3wgbfDTiXogFAi2HMWcd/I7dqJz+P/ATtKlz+XAIn4pUdEGSe2aTPwybfvF4kURZLBRuq0FjzjDEnIB+fn8OERex8w07rP4Om6QEPqXO32IJGHSUyrx6WAc5uGeTbJIi0Y9U2+ef5nceA4/5kV5sVa3+r/HGo8Uf+951oFUwr0RiCY9l6qX35AR9vfmUZIx99/tNavKXVKj7JGFrgOI0/YxFNFKNBZx211DzKwQ8Lw/dTo0DrCJ/e2Ku3YV7u+8KlqD5gMqDVCAfWkxS5WkQktTmx8h++YYBhI02xEHH/6dl/8zYTmhXYDaHb1vagPH8aRQExdaPvw0NSUGFvpz/PynlTNR9l2VS+av7bZnVF/KmHGHxgOHv2cq9wU8VoWyO+zeyiVFvs7K1EAGZTywCRnANCqfxO5RYcMXruJguPQlpAtYiPrKetfms/IOHVGy9whAmRg6l0juEuWoU1GrmZZE2AP/XIZpyXnncS/v0Kc+vFXKC3zBgqDFfAP+km1gICb7f4kOteL0WADCdSgrO/5+fqgFEdNYDUaWDpUupts7qr9cYQgGSWvdFHvWs4yWAMEGqp8l6Bd6eox9xm82T2L5YIIkWBdWr4tcQuFWb61HCXsNbPeBl2aJOQnhnLN9wlXh9Ovq9NZRO3xigrPJg9F4bcTrFtqfWubw4Qf/vOXursjPyek64GpCir/N60822JC+4tmuV6CVS/uTpmTMF/Dgy4eggIuOSXb9cstgCGcxVrEmuUbXBP2pwcwCMlSD+cB8kTyV8Bu+E3IvdBAg/u2MEqv94lSA7Rp1C+SVnESavt8hLmT75oXxnjUK0Moq8EOAZsPnMe0/EeFQ24ln8fNAkB8hlkyhHRRbyE2rZoxNcRfMPf7YAMFHV8Kbj7yYpzhS116bCv4GPbJ8SzfBr88C+qYGkmqmKGGgcWHnPiG01zfoyfniw3akm25IRCUG/qUaXM+/kr7WNFISt3fzavduX5+xiZ4oWYNAvsjQLFuQtpKHrOTsw5sxnJI3JNyMOmce8vGRRjIuTfn8oLv/fC+q+PouhRr149amFE9lBmXHLVrt9UHWah98QrmGncXrxcedY84frFdBFtUg648nIyguGKInqpbHNQtMNAlnIPJhjQNCCWx0elB4c2iDTOWiA/Ouy9AfEqgrw/3knuIChqFf+nWgzdFesco3xuH0jX9I8B9h+2XSakxpFjKNl8SvsBCqmtE7aSZjx32JFoRVw6P/Nia9ZsIzxb+57EhtO4qqPpfBVS3GL94EHNUxP+M4sDLU+jL6olYmMuahcpp5XUdvfdCDImITB1b1Y2/BP6hB7yUZSUg6I3GRhRlWa0A22/J4R8xWqI654HR0A4JPcPIE3pLqjaKcts0cQqxj0Td64BToNucMqQ6TRDHRPW/c2auoDXqwbJrfiOHRXZBZ3h7sqpFzm8m4NwgQOQuiZXYk4A0Snzn5A5dm6cbKl/XkUrMaWVoTDLNHFVloKZGGYC0hgM/eZOPd0S5oObbgn65FhKviVUGbP178kxuIFJMBcH6VwSJ/rDZDzdSkG18qTOHvK1m177OWP2HhiHe0isMoktPcKQGyIMcYYzEWq7nNU3sh+nX3Xbsp/kNSfT/E5CnB99uMOsS7XONzHTVPog5Izulq113G5FsM8suVHHYvhVg6wGdmqK4hen166EQb6Q7od7QYeFkt0MCYb440eypTELxpxVyzwhXPTNrN/J+hi9qDIdXVSETk+lDjwsifYpj42iBwr14xmOB5orNSAGwukIghsthM+PAZdOnoFtqJmrHVvKrqnYZSSvT+9uDRkDUNz27ZGIuZL9l3S7E6KFjXlCF2jE19m7GWm3K8NaOa6qnNwPz9q4eb9mFUoj2QP4ieiWO2PurJS1LLejrOPgTIRPU9ANviSfTokChdK6TCLj4RIOAlFl4UoNhj/1sTYhQQgeV0T10K2sjVVG3CJ1zpdPF+27Af892dkzObtIml4TvbtqRrCt1aDyXws8yko07R39sZFsSQewJTsINDUZPxcRFZ/9AuSLT5o1dIVCfT3HPftH1gQmrGKO2n6NDJC4Hz9/5CjsOZtp4+OAzYyWB4K2RKU/2kvrxGajxz8OwJ9Wu4yeFG6S6jJvC7l+qQAc2Bt5XGuTQ0URZNzL6bPrKUwMk1eXqPjDmQCGThsyYaCQ0Uqpgi3zNco2dzq1GQbNZOtvLBsSdep4xt3jeztNXKXVJ0lSInpxWWpLsanB/646BFnZH76xGH94chT6m169iZ0k1lEXA+xvt7K951gWJtHlqk1qNXkqREUuEbSMF4un/D/4VegACGr3Zv++gzHd/rkpCk2tZWcSpti5kG3RlOYBmXnDH1aGI6mqeP2GUHlKx4vFLfjLn4HrD0IU/XI25cOd829F8Sg0a6qoDrcUOReeTteCgyH6sGavMihtsuy0salSZkdCgwYQOV9Rc3v1mOGu2r9RMZaNk6l1myY9Qt7F58Er4nGKQ5jQv+DgvgzMyVFfwEZqckonoJA0CUbHu0ciJwwbohDC3hiM7X/EMII3pLsD6Ot13pjKv4hVa+Sh9ln9PAALmdnnGu6FsyTHImGUg9SFjk/63iwIUIy0ueJ6DMqidej0hdnNVxV1uQz4DXXUewRx41qS4ZVmneX1eC6ZnUyeuE05TYaA7gueQ9hPRVj3xixElHAdgqpSGSXV2NxCEMqlReC8KDKWb77iW97bsn6zUcYe2ghoEwFwF0OUMUsUMS0yECpImamvdOsrTHNNZFL171nRVBLvSnsgsUUk0kkn8cvHYl9sudZ2afOlQUlloTN96aoB3n4c4JS/5N2iZ117gpHmm0rewI9Pb0+gKiHoooRNIb/80oXvAL+qrSLOESmY0XWRIfUFPAwpdHkDjT99hcsvE46XkDME0pcPtsZIxE0GpJQOEAVrGWzU6+bYSP7/XW6nuk7IfC7wpa8BMBxTFQyM2mKahwYSJaHyGB7Xa2duv82PH2snnRGZ7/7FIYbqReuO/r65XhhpaPr7OpNiS0itw/2cZzLC2yviB5RN65g7YruH/YFOYjklT4pJkLIKLlgz8tzfHo/qkfQA3u+b9q5kWqyTR3rbYNlJC5mqJUMCpw6oQYKv6Z5WOaHSx7sZpd7CD/k5qylz41ps/fN6H6SkmLY6vKsZhjTBBS11TxF3uuCLRxIbSYpxtOxegAmtCASlKEMrVLEe8QrnzvUgNsuOPs2U/LGA7i2p2osWHJJxn9Y4Sae2BrHWJQIrOjp6ayYO57P5/yvs5a3HD+p/H1RV+p9v/pN8KA0p8tKKylKw1qw0B+AthKZurGr6TYXad9Ewribp35nFPXQY1YHRvQB0newsr4kMJ+cZvX5Cw+StnTatJyp/CqGlhTbM2Are9SPHQOkIYQUs8sqkoru+20PK6MuTZ59LB/nrIDBpkxySrQZ6zypr5Vrh6QL/0Rs22g8msE42q0UddVkgqF59zeOav49HQzdh9I9CbyfAPZmuG10JleYtOZoXNfOXFoYw7iurGFWD2sGnQIjJC5DUgDODe/0qBVer0J3UPgg8A9Z/ysNlJw9im4O3J1s/csA09xScqAKEuBeGXKUrZ73gFd7iMPGPN+v8nFLD0m6l/nYc0yyTqbgUeu2FonedqzVVmuEXxdlAHZA4GNQyAQi1fnOmzg470A7ojvX3WeqRGsIseUpLXtGfdWaP4XwshmAlsSlBSRhcWW1SeyWP2BiBYclGDAzxkXuMwwEpLqgHyZvojoX4a6npbEj6Z8b+8Z4e1NGC8nodWf/vSuTWy702ioSe6nszjBq725K68/8GQGuSMTP/J2x313QoTj8HcwC+H+PeW953OctY7M4k5eNpIWH30BZ5XLj5Lse0UjXGjxP+3hV0CWr+eDkXqzKL8GWKHKwIlNvUVyvg7KxYv4/BzANnGItEWoH/fR9tU+ie4iVIzY0x0TBIVHtm7C6ABcsH5rwe0af2PDpUHHa4w7AtXyMCt5vesdVgHDxdAHzvnIVCDIAAAA" width="300" height="400" decoding="async" alt="Retrato do treinador"><div><strong>V.DIAS</strong><span>DISCIPLINA • LIDERANÇA • PROPÓSITO</span></div></div>
+      <div class="nav-header">
+        <button type="button" class="btn-ghost-sm btn-back" data-target="screen-home">← Voltar</button>
+      </div>
+      <div class="vd-card" style="margin-top: 10px;">
+        <h2 style="font-size: 20px; font-weight: 700; margin: 0 0 6px 0; color: #F5F5F5;">Área do treinador</h2>
+        <p style="font-size: 13px; color: #9A9A9A; margin: 0 0 18px 0;">Informe seu PIN de segurança para gerenciar alunos e fichas.</p>
+        <form id="form-coach-pin">
+          <div class="form-group">
+            <label class="form-label" for="coach-pin-input">PIN de Acesso</label>
+            <input type="password" inputmode="text" id="coach-pin-input" class="vd-input"
+              placeholder="••••" style="text-align: center; font-size: 20px; letter-spacing: 6px;" required>
+          </div>
+          <div id="coach-pin-error" style="color: #FF6B6B; font-size: 13px; margin-bottom: 12px; display: none;"></div>
+          <button type="submit" class="btn-gold" id="btn-coach-entrar">ENTRAR</button>
+        </form>
+        <p style="font-size: 12px; color: #666; margin-top: 16px; margin-bottom: 0; text-align: center;">
+          O PIN é definido no código do Apps Script.
+        </p>
+      </div>
+    </section>
+        <section id="screen-catalogo" class="screen">
+      <div class="nav-header">
+        <button type="button" class="btn-ghost-sm" id="btn-catalogo-voltar">← Voltar</button>
+        <span class="nav-title">Catálogo de Prescrições</span>
+        <div style="display: flex; gap: 8px;">
+          <button type="button" class="btn-ghost-sm" id="btn-catalogo-sync" style="color: #4A9EFF; font-size: 11px;">⟳ Sincronizar</button>
+          <button type="button" class="btn-ghost-sm" id="btn-catalogo-novo" style="color: #FFC93C;">＋ Novo</button>
+        </div>
+      </div>
+
+      <div class="form-group" style="margin-bottom: 10px;">
+        <input type="text" id="catalogo-busca" class="vd-input" placeholder="Buscar por problema ou tratamento...">
+      </div>
+
+      <div class="filtro-tipo" id="catalogo-filtro" style="margin-bottom: 10px;">
+        <button type="button" class="on" data-cat="">Todos</button>
+        <button type="button" data-cat="Musculação">Musculação</button>
+        <button type="button" data-cat="Funcional">Funcional</button>
+        <button type="button" data-cat="Preparação Física">Prep. Física</button>
+        <button type="button" data-cat="Fisioterapêutico">Fisio</button>
+      </div>
+
+      <div class="form-group" style="margin-bottom: 14px;">
+        <select id="catalogo-filtro-problema" class="vd-select">
+          <option value="">Todos os problemas</option>
+        </select>
+      </div>
+
+      <div id="catalogo-total" style="font-size: 12px; color: #9A9A9A; margin-bottom: 10px;"></div>
+      <div id="catalogo-lista"></div>
+    </section>
+    <section id="screen-adesao" class="screen">
+      <div class="nav-header">
+        <button type="button" class="btn-ghost-sm" id="btn-adesao-voltar">← Voltar</button>
+        <h2 class="nav-title" id="vd-indicador-titulo">Indicadores</h2>
+        <div style="width: 50px;"></div>
+      </div>
+      <p id="adesao-resumo"></p>
+      <div id="adesao-lista"></div>
+    </section>
+    <section id="screen-coach-painel" class="screen">
+      <header class="painel-cabecalho">
+        <div>
+          <div class="painel-marca">V.DIAS</div>
+          <h1 class="nav-title">Painel do Treinador</h1>
+        </div>
+        <div class="painel-acoes-topo">
+          <button type="button" class="btn-gold" id="btn-goto-novo-aluno">+ Novo aluno</button>
+          <div class="sino-wrap">
+            <button type="button" class="btn-icon-circle" id="btn-sino" title="Notificações" aria-label="Notificações">🔔</button>
+            <span class="sino-badge" id="sino-badge" style="display:none;">0</span>
+          </div>
+          <button type="button" class="btn-ghost-sm" id="btn-coach-sair">Sair</button>
+        </div>
+      </header>
+      <button type="button" id="vd8341-menu-toggle" class="btn-outline-gold" aria-controls="vd8341-menu" aria-expanded="false">☰ Menu administrativo</button>
+      <div class="vd8341-layout">
+        <nav id="vd8341-menu" aria-label="Menu administrativo do treinador">
+          <div class="painel-menu-grupo">
+            <p class="vd8341-menu-label">Gestão</p>
+            <button type="button" class="btn-outline-gold" id="vd93-abrir">Minha agenda</button>
+            <button type="button" class="btn-outline-gold" onclick="vd834Abrir(true)">Gestão comercial</button>
+            <button type="button" class="btn-outline-gold" onclick="vdCapacidadeAbrir()">Capacidade operacional</button>
+          </div>
+          <div class="painel-menu-grupo">
+            <p class="vd8341-menu-label">Acompanhamento</p><button type="button" class="btn-outline-gold" onclick="n46manager.open()">Alimentação</button>
+            <button type="button" class="btn-outline-gold" id="btn-ver-mais-indicadores" aria-controls="coach-dashboard-wrap" aria-expanded="false">Ver indicadores ▾</button>
+          </div>
+          <div class="painel-menu-grupo">
+            <p class="vd8341-menu-label">Biblioteca</p>
+            <button type="button" class="btn-outline-gold" id="btn-goto-catalogo">Catálogo</button>
+            <button type="button" class="btn-outline-gold" id="btn-gerenciar-exercicios">Gerenciar exercícios</button>
+            <button type="button" class="btn-outline-gold" onclick="vd833Coach()">Gerenciar orientações</button>
+          </div>
+        </nav>
+        <div class="vd8341-main">
+          <div id="coach-dashboard-wrap" style="display: none;">
+            <div id="coach-dashboard-retencao" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 8px;"></div>
+            <div id="coach-dashboard-extra" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px;"></div>
+          </div>
+          <div class="painel-lista-cabecalho">
+            <div>
+              <h2 id="painel-alunos-titulo">Alunos</h2>
+              <span id="coach-total-alunos" role="status">0 alunos</span>
+            </div>
+            <div class="painel-lista-acoes">
+              <button type="button" class="btn-ghost-sm" id="btn-coach-recolher-alunos" aria-expanded="true" aria-controls="coach-alunos-wrap">Recolher ▴</button>
+              <button type="button" class="btn-icon-circle" id="btn-coach-recarregar" title="Recarregar alunos" aria-label="Recarregar lista de alunos">↻</button>
+            </div>
+          </div>
+          <div id="coach-alunos-wrap">
+            <div class="painel-controles">
+              <div class="painel-busca">
+                <input type="search" id="coach-busca-input" class="vd-input" placeholder="Buscar por nome ou código…" aria-label="Buscar aluno por nome ou código">
+              </div>
+              <div class="filtro-tipo" id="filtro-tipo" role="group" aria-label="Filtrar por tipo de atendimento">
+                <button type="button" class="on" data-tipo="" aria-pressed="true">Todos</button>
+                <button type="button" data-tipo="Consultoria" aria-pressed="false">Consultoria</button>
+                <button type="button" data-tipo="Presencial" aria-pressed="false">Presencial</button>
+              </div>
+            </div>
+            <div id="coach-alunos-list" role="region" aria-labelledby="painel-alunos-titulo"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+<section id="screen-gerenciar-exercicios" class="screen">
+  <div class="nav-header">
+    <button type="button"
+      class="btn-ghost-sm btn-back"
+      data-target="screen-coach-painel">
+      ← Voltar
+    </button>
+    <h2 class="nav-title">Gerenciar Exercícios</h2>
+  </div>
+
+  <div class="vd-card">
+    <h3 style="color:#FFC93C; margin-top:0;">
+      Catálogo de Exercícios
+    </h3>
+    <p style="color:#9A9A9A; font-size:13px;">
+      Cadastre, edite, desative e reative exercícios
+      utilizados nas prescrições de treinamento.
+    </p>
+  </div>
+
+  <button type="button"
+    class="btn-gold"
+    id="btn-novo-exercicio"
+    style="margin-bottom:14px;">
+    ＋ CADASTRAR EXERCÍCIO
+  </button>
+
+  <button type="button" class="btn-outline-gold" id="vd-lote-abrir" style="margin-bottom:14px">＋ CADASTRAR EM LOTE</button>
+  <div id="vd-lote-painel" class="vd-card" style="display:none">
+    <h3 style="color:var(--accent);margin:0 0 8px">Cadastro em lote</h3>
+    <p style="font-size:13px;margin:0 0 12px">Preencha os cartões. Campos totalmente vazios serão ignorados.</p>
+    <div id="vd-lote-lista"></div>
+    <div class="vd-lote-acoes">
+      <button type="button" id="vd-lote-adicionar" class="btn-outline-gold">＋ Adicionar 3 campos</button>
+      <button type="button" id="vd-lote-salvar" class="btn-gold">SALVAR TODOS</button>
+      <button type="button" id="vd-lote-limpar" class="btn-outline-gold">Limpar cadastrados</button>
+      <button type="button" id="vd-lote-fechar" class="btn-ghost-sm">Fechar</button>
+      <p id="vd-lote-status" role="status" style="white-space:pre-wrap;font-size:13px;margin:0;grid-column:1/-1"></p>
+    </div>
+  </div>
+  <div class="form-group">
+    <input type="text"
+      id="busca-gerenciar-exercicios"
+      class="vd-input"
+      placeholder="Buscar exercício...">
+  </div>
+
+<div id="form-cadastro-exercicio"
+     class="vd-card"
+     style="display:none;">
+
+  <h3 style="color:#FFC93C; margin-top:0;">
+    Novo Exercício
+  </h3>
+
+  <div class="form-group">
+    <label class="form-label">Nome do exercício</label>
+    <input type="text"
+           id="cad-exercicio-nome"
+           class="vd-input"
+           placeholder="Ex.: Supino Reto">
+  </div>
+
+  <div class="form-group">
+    <label class="form-label">Grupo muscular principal</label>
+    
+<input type="text"
+       id="cad-exercicio-grupo"
+       class="vd-input"
+       list="lista-grupos-exercicio"
+       placeholder="Selecione ou digite um novo grupo">
+
+<datalist id="lista-grupos-exercicio"></datalist>
+
+  </div>
+
+  <div class="form-group">
+    <label class="form-label">Grupo muscular secundário</label>
+    <input type="text"
+           id="cad-exercicio-grupo-sec"
+           class="vd-input"
+           placeholder="Ex.: Tríceps">
+  </div>
+
+  <div class="form-group">
+    <label class="form-label">Link do vídeo (opcional)</label>
+    <input type="url"
+           id="cad-exercicio-video"
+           class="vd-input"
+           placeholder="https://youtube.com/...">
+  </div>
+
+  <div class="form-group">
+    <label class="form-label" for="cad-exercicio-ilustracao">Link da ilustração ou GIF (HTTPS)</label>
+    <input type="url" id="cad-exercicio-ilustracao" class="vd-input" maxlength="2048" placeholder="https://res.cloudinary.com/...">
+    <button type="button" id="btn-preview-biblioteca-vd" class="btn-ghost-sm" style="margin-top:8px">VISUALIZAR ILUSTRAÇÃO</button>
+    <p id="status-preview-biblioteca-vd" aria-live="polite" style="font-size:12px;margin-top:8px"></p>
+    <img id="preview-biblioteca-vd" alt="Prévia da ilustração do exercício" referrerpolicy="no-referrer" style="display:none;width:100%;max-width:440px;max-height:360px;object-fit:contain;margin:8px auto;border-radius:8px">
+  </div>
+  <div class="form-group">
+    <label class="form-label" for="cad-exercicio-execucao">Orientações de execução</label>
+    <textarea id="cad-exercicio-execucao" class="vd-input" rows="5" maxlength="10000" placeholder="Descreva a execução do exercício"></textarea>
+  </div>
+  <div class="form-group">
+    <label class="form-label" for="cad-exercicio-cuidados">Cuidados técnicos</label>
+    <textarea id="cad-exercicio-cuidados" class="vd-input" rows="5" maxlength="10000" placeholder="Descreva os cuidados técnicos"></textarea>
+  </div>
+  <p id="aviso-protecao-exercicio-vd" style="font-size:12px;color:#FFC93C;margin:10px 0;"></p>
+
+  <button type="button"
+          id="btn-salvar-cadastro-exercicio"
+          class="btn-gold">
+    SALVAR EXERCÍCIO
+  </button>
+
+  <button type="button"
+          id="btn-cancelar-cadastro-exercicio"
+          class="btn-ghost-sm"
+          style="margin-top:12px;">
+    CANCELAR
+  </button>
+
+</div>
+
+  <div class="vd-il-filtros">
+    <select id="vd-il-grupo" class="vd-select" aria-label="Filtrar por grupo muscular">
+      <option value="">Todos os grupos musculares</option>
+    </select>
+    <select id="vd-il-gestao" class="vd-select" aria-label="Filtrar por ilustração">
+      <option value="">Todas as ilustrações</option>
+      <option value="com">Com ilustração</option>
+      <option value="sem">Sem ilustração</option>
+    </select>
+  </div>
+  <div id="lista-gerenciar-exercicios"></div>
+</section>
+
+    <section id="screen-novo-aluno" class="screen">
+      <div class="nav-header">
+        <button type="button" class="btn-ghost-sm btn-back" data-target="screen-coach-painel">← Cancelar</button>
+        <span class="nav-title">Cadastrar Aluno</span>
+        <div style="width: 50px;"></div>
+      </div>
+      <form id="form-novo-aluno" class="vd-card">
+        <div class="form-group">
+          <label class="form-label" for="novo-nome">Nome Completo *</label>
+          <input type="text" id="novo-nome" class="vd-input" required placeholder="Ex: Lucas Ferreira">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="novo-whatsapp">WhatsApp</label>
+          <input type="tel" id="novo-whatsapp" class="vd-input" placeholder="DDD ou + código do país" autocomplete="tel" maxlength="32">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="novo-email">E-mail do aluno (opcional)</label><input type="email" id="novo-email" class="vd-input" maxlength="254" autocomplete="off" placeholder="aluno@exemplo.com"><small id="novo-email-status" style="display:block;margin-top:5px;color:#FFC93C">Necessário para confirmação das avaliações.</small></div><div class="form-group"><label class="form-label" for="novo-objetivo">Objetivo</label>
+          <input type="text" id="novo-objetivo" class="vd-input" placeholder="Ex: Hipertrofia e definição">
+        </div>
+        <div class="selector-grid">
+          <div>
+            <label class="form-label" for="novo-nivel">Nível</label>
+            <select id="novo-nivel" class="vd-select">
+              <option value="Iniciante">Iniciante</option>
+              <option value="Intermediário" selected>Intermediário</option>
+              <option value="Avançado">Avançado</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="novo-freq">Frequência</label>
+            <select id="novo-freq" class="vd-select">
+              <option value="1">1x / sem</option>
+              <option value="2">2x / sem</option>
+              <option value="3">3x / sem</option>
+              <option value="4" selected>4x / sem</option>
+              <option value="5">5x / sem</option>
+              <option value="6">6x / sem</option>
+              <option value="7">7x / sem</option>
+            </select>
+          </div>
+        </div>
+                <div class="form-group">
+          <label class="form-label" for="novo-tipo">Tipo de Atendimento</label>
+          <select id="novo-tipo" class="vd-select">
+            <option value="Consultoria" selected>Consultoria (online)</option>
+            <option value="Presencial">Presencial</option>
+          </select>
+          <label style="display:flex;align-items:center;gap:8px;margin-top:10px"><input type="checkbox" style="width:18px;height:18px" id="novo-teste463"> Aluno de teste · excluir dos indicadores de treino</label>
+        </div>    
+        <div class="form-group">
+          <label class="form-label" for="novo-status">Status</label>
+          <select id="novo-status" class="vd-select">
+            <option value="Ativo" selected>Ativo</option>
+            <option value="Pausado">Pausado</option>
+            <option value="Encerrado">Encerrado</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="novo-obs">Observações / Restrições</label>
+          <textarea id="novo-obs" class="vd-textarea" rows="3" placeholder="Histórico de lesões, preferências..."></textarea>
+        </div>
+        <button type="submit" class="btn-gold" id="btn-submit-novo-aluno">CADASTRAR</button>
+      </form>
+    </section>
+
+    <section id="screen-aluno-gerado" class="screen">
+      <div class="vd-card" style="text-align: center; padding-top: 28px; padding-bottom: 28px;">
+        <span style="font-size: 32px;">🎉</span>
+        <h2 style="font-size: 22px; font-weight: 700; margin: 8px 0; color: #F5F5F5;">Aluno cadastrado</h2>
+        <p style="font-size: 13px; color: #9A9A9A; margin: 0 0 16px 0;">
+          Envie este código para o aluno. É com ele que ele acessa o treino.
+        </p>
+        <div class="code-display-box">
+          <div class="form-label" style="margin-bottom: 4px;">Código de Acesso</div>
+          <div class="code-big-text" id="gerado-codigo-val">VD-0000</div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 20px;">
+          <button type="button" class="btn-outline-gold" id="vd91-gerado">CONFIGURAR HORÁRIOS CONTRATADOS</button>
+          <button type="button" class="btn-gold" id="btn-copiar-codigo-gerado">COPIAR CÓDIGO</button>
+          <button type="button" class="btn-outline-gold" id="btn-enviar-anamnese-gerado">ENVIAR ANAMNESE NO WHATSAPP</button>
+          <button type="button" class="btn-outline-gold" id="vd951-gerado">Definir meta semanal</button>
+          <button type="button" class="btn-ghost-sm" id="btn-gerado-outro" style="justify-content: center; font-size: 14px;">
+            Cadastrar outro aluno
+          </button>
+          <button type="button" class="btn-outline-gold" id="btn-gerado-painel" style="margin-top: 4px;">
+            Voltar ao Painel
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-prescrever" class="screen">
+      <div class="nav-header">
+        <button type="button" class="btn-ghost-sm btn-back" data-target="screen-coach-painel">← Voltar</button>
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <button type="button" class="btn-ghost-sm" id="btn-coach-ver-evolucao"
+            style="color: #FFC93C; border: 1px solid rgba(255, 201, 60, 0.35); padding: 5px 10px; font-size: 12px; font-weight: 600;">
+            Evolução
+          </button>
+          <div style="text-align: right;">
+            <div id="presc-aluno-nome" style="font-weight: 700; font-size: 14px;">Aluno</div>
+            <div id="presc-aluno-codigo" class="mono-code" style="font-size: 12px;">VD-XXXX</div>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="btn-outline-gold" id="btn-presc-catalogo" style="width: 100%; margin-bottom: 14px;">
+        📚 CONSULTAR CATÁLOGO DE PRESCRIÇÕES
+      </button>
+
+      <div class="selector-grid vd-presc-toolbar">
+        <div>
+          <label class="form-label" for="presc-semana">Semana</label>
+          <select id="presc-semana" class="vd-select">
+            <option value="1">Semana 1</option>
+            <option value="2">Semana 2</option>
+            <option value="3">Semana 3</option>
+            <option value="4">Semana 4</option>
+            <option value="5">Semana 5</option>
+            <option value="6">Semana 6</option>
+            <option value="7">Semana 7</option>
+            <option value="8">Semana 8</option>
+            <option value="9">Semana 9</option>
+          </select>
+        </div>
+        <div>
+          <label class="form-label" for="presc-sessao">Sessão</label>
+          <select id="presc-sessao" class="vd-select">
+            <option value="A">Sessão A</option>
+            <option value="B">Sessão B</option>
+            <option value="C">Sessão C</option>
+            <option value="D">Sessão D</option>
+            <option value="E">Sessão E</option>
+            <option value="F">Sessão F</option>
+            <option value="G">Sessão G</option>
+          </select>
+        </div>
+      <button type="button" id="vd-abrir-plano-pdf" class="btn-outline-gold">Imprimir / Salvar PDF</button></div>
+<div class="vd-presc-layout"><div class="vd-presc-main"><div style="margin-top: 20px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+          <h3 style="font-size: 15px; font-weight: 700; margin: 0; color: #F5F5F5;">Exercícios desta sessão</h3>
+          <span id="presc-sessao-count" style="font-size: 12px; color: #9A9A9A;">0 itens</span>
+        </div>
+        <div id="presc-exercicios-list"></div>
+      </div>
+      <div style="margin-top: 24px; padding: 12px; text-align: center; color: #888; font-size: 12px; border-top: 1px solid #1f1f1f;">
+        <span id="presc-total-plano">Total no plano: 0 exercícios</span>
+      </div>
+</div><aside class="vd-presc-tools">      <details class="vd-presc-fold"><summary class="vd-presc-principal">Prescrever exercício</summary><form id="form-add-exercicio" class="vd-card">
+        <div style="font-size: 14px; font-weight: 700; color: #FFC93C; margin-bottom: 12px;">
+          Prescrever Exercício
+        </div>
+        <div class="form-group">
+          <div class="vd-il-filtros"><select id="vd-il-presc" class="vd-select" aria-label="Filtrar por ilustração">
+      <option value="">Todas as ilustrações</option>
+      <option value="com">Com ilustração</option>
+      <option value="sem">Sem ilustração</option>
+    </select></div>
+          <label class="form-label" for="presc-exercicio">Exercício *</label>
+          <input type="text" id="presc-exercicio" class="vd-input" required placeholder="Ex: Supino Reto Halteres" list="vd-il-lista-presc" autocomplete="off">
+          <datalist id="vd-il-lista-presc"></datalist>
+          <datalist id="lista-exercicios"></datalist>
+          <div id="vd-il-previa-presc" class="vd-il-selecao" aria-live="polite" hidden></div>
+          <div id="presc-exercicio-status" style="font-size: 11px; margin-top: 6px; line-height: 1.4; display: none;"></div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+          <div class="form-group">
+            <label class="form-label" for="presc-series">Séries</label>
+            <input type="number" id="presc-series" class="vd-input" value="3" min="1" max="20">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="presc-reps">Reps</label>
+            <input type="text" id="presc-reps" class="vd-input" value="10" placeholder="10 ou 8-12">
+          </div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+          <div class="form-group">
+            <label class="form-label" for="presc-carga">Carga Alvo (kg)</label>
+            <input type="number" id="presc-carga" class="vd-input" placeholder="Ex: 80" step="0.5">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="presc-rpe">RPE Alvo (1-10)</label>
+            <input type="number" id="presc-rpe" class="vd-input" value="8" min="1" max="10">
+          </div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+          <div class="form-group">
+            <label class="form-label" for="presc-descanso">Descanso</label>
+            <input type="text" id="presc-descanso" class="vd-input" placeholder="120s" value="90s">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="presc-obs">Observação</label>
+            <input type="text" id="presc-obs" class="vd-input" placeholder="Cadência 3010">
+          </div>
+        </div>
+        <div class="form-group"><label class="form-label" for="vd-tec">Técnica de treino</label><datalist id="vd-tec-opcoes"><option>Pirâmide crescente</option><option>Pirâmide decrescente</option><option>Drop-set</option><option>Rest-pause</option><option>Bi-set</option><option>Tri-set</option><option>Super-série</option><option>Isometria</option><option>Cadência controlada</option><option>Pausa no movimento</option><option>Cluster</option></datalist><select id="vd-tec" class="vd-select" style="width:100%"><option value="">Convencional</option><option>Pirâmide crescente</option><option>Pirâmide decrescente</option><option>Drop-set</option><option>Rest-pause</option><option>Bi-set</option><option>Tri-set</option><option>Super-série</option><option>Isometria</option><option>Cadência controlada</option><option>Pausa no movimento</option><option>Cluster</option></select><label id="vd47-wrap" hidden>Grupo da sequência <select class="vd-select" id="vd47-grupo"><option value="">Independente</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option><option>G</option><option>H</option></select></label><small id="vd-tec-ajuda" style="color:#bbb;display:block;line-height:1.45" aria-live="polite"></small></div>
+        <div class="form-group"><label class="form-label" for="presc-como-executar">Como executar (editável por aluno)</label><textarea id="presc-como-executar" class="vd-input" rows="3" style="width:100%;resize:vertical;" placeholder="Instruções específicas para este aluno"></textarea></div>
+        <div class="form-group"><label class="form-label" for="presc-dicas-treinador">Dicas do treinador (editável por aluno)</label><textarea id="presc-dicas-treinador" class="vd-input" rows="3" style="width:100%;resize:vertical;" placeholder="Cuidados, ajustes e pontos de atenção"></textarea></div>
+        <button type="submit" class="btn-gold" style="margin-top: 6px;">ADICIONAR À SESSÃO</button>
+        <button type="button" id="btn-adicionar-fila"
+  class="btn-outline-gold" style="margin-top: 10px;">
+  + ADICIONAR À FILA
+</button>
+      </form></details>
+
+
+<div id="painel-prescricao-lote" class="vd-card"
+  style="display:none; border-color:#FFC93C;">
+
+  <div style="font-weight:800; color:#FFC93C; margin-bottom:12px;">
+    FILA DE PRESCRIÇÃO
+  </div>
+
+  <div id="lista-fila-prescricao"></div>
+
+  <button type="button" id="btn-salvar-fila"
+    class="btn-gold" style="margin-top:12px;">
+    SALVAR TODOS OS EXERCÍCIOS
+  </button>
+
+  <button type="button" id="btn-limpar-fila"
+    class="btn-ghost-sm" style="margin-top:10px;">
+    Limpar fila
+  </button>
+</div>
+
+
+
+<details class="vd-presc-fold"><summary>Importar PDF</summary><div id="vd-import-pdf" class="vd-card" style="margin-top:16px;border-color:#5e5540;">
+ <div style="font-weight:800;color:#FFC93C;margin-bottom:8px;">IMPORTAR TREINO DE PDF</div>
+ <div style="font-size:12px;color:#aaa;margin-bottom:12px;">Somente PDF com texto selecionável. Confira todos os campos antes de confirmar.</div>
+ <input id="vd-pdf-file" type="file" accept="application/pdf,.pdf" style="max-width:100%;margin-bottom:10px;" />
+ <button id="vd-pdf-ler" type="button" class="btn-outline-gold">LER PDF E MOSTRAR PRÉVIA</button>
+ <div id="vd-pdf-status" style="margin:10px 0;color:#bbb;font-size:12px;" role="status"></div>
+ <div id="vd-pdf-preview" style="display:none;">
+  <div style="font-size:12px;color:#ffc93c;margin-bottom:8px;">PRÉVIA EDITÁVEL — nenhum dado salvo ainda</div>
+  <div id="vd-pdf-rows"></div>
+  <label class="form-label" for="vd-pdf-destino">Destino</label>
+  <select id="vd-pdf-destino" class="vd-select"><option value="fila">Fila de prescrição do aluno selecionado</option><option value="modelo">Biblioteca de modelos</option></select>
+  <button type="button" id="vd-pdf-confirmar" class="btn-gold" style="margin-top:12px;">CONFIRMAR IMPORTAÇÃO</button>
+ </div>
+</div>
+</details>
+
+<details class="vd-presc-fold"><summary>Biblioteca de modelos</summary><div id="painel-modelos-treino" class="vd-card"
+     style="margin-top:16px; border-color:#444;">
+
+  <div style="font-weight:800; color:#FFC93C; margin-bottom:8px;">
+    BIBLIOTECA DE MODELOS
+  </div>
+
+  <div style="font-size:13px; color:#AAA; margin-bottom:14px;">
+    Salve seus treinos como modelos particulares e reutilize
+    com outros alunos.
+  </div>
+
+  <button type="button" id="btn-criar-modelo"
+          class="btn-outline-gold">
+    SALVAR FILA COMO MODELO
+  </button>
+
+  <button type="button" id="btn-duplicar-semana-fila"
+          class="btn-ghost-sm" style="margin-top:10px;">
+    DUPLICAR SEMANA NA FILA
+  </button>
+
+  <button type="button" id="btn-listar-modelos"
+          class="btn-ghost-sm" style="margin-top:10px;">
+    VER MEUS MODELOS
+  </button>
+
+  <div id="lista-modelos-treino"
+       style="display:none; margin-top:14px;">
+  </div>
+
+</div>
+
+</details>
+<details class="vd-presc-fold"><summary>Ações da semana e da sessão</summary><div id="vd44box"></div><div class="vd-presc-actions"><button type="button" id="vd-copy-saved" class="btn-outline-gold">Duplicar semanas</button><button type="button" id="vd-copy-student" class="btn-outline-gold">Copiar para aluno</button><button type="button" id="vd-save-ready" class="btn-outline-gold">Salvar modelo</button></div><div class="vd-presc-delete-actions"><button type="button" id="vd-del-session">Excluir sessão</button><button type="button" id="vd-del-week">Excluir semana</button></div>      </details></aside></div>
+    </section>
+
+    <section id="screen-volume" class="screen">
+      <div class="nav-header">
+        <button type="button" class="btn-ghost-sm btn-back" data-target="screen-coach-painel">← Voltar</button>
+        <span class="nav-title">Volume de Treino</span>
+        <div style="text-align: right;">
+          <div id="vol-aluno-nome" style="font-weight: 700; font-size: 14px;">Aluno</div>
+          <div id="vol-aluno-codigo" class="mono-code" style="font-size: 12px;">VD-XXXX</div>
+        </div>
+      </div>
+      <div class="selector-grid">
+        <div>
+          <label class="form-label" for="vol-semana">Semana</label>
+          <select id="vol-semana" class="vd-select">
+            <option value="">Todas</option>
+            <option value="1">Semana 1</option>
+            <option value="2">Semana 2</option>
+            <option value="3">Semana 3</option>
+            <option value="4">Semana 4</option>
+            <option value="5">Semana 5</option>
+            <option value="6">Semana 6</option>
+            <option value="7">Semana 7</option>
+            <option value="8">Semana 8</option>
+            <option value="9">Semana 9</option>
+          </select>
+        </div>
+        <div>
+          <label class="form-label" for="vol-sessao">Sessão</label>
+          <select id="vol-sessao" class="vd-select">
+            <option value="">Todas</option>
+            <option value="A">Sessão A</option>
+            <option value="B">Sessão B</option>
+            <option value="C">Sessão C</option>
+            <option value="D">Sessão D</option>
+            <option value="E">Sessão E</option>
+            <option value="F">Sessão F</option>
+            <option value="G">Sessão G</option>
+          </select>
+        </div>
+      </div>
+      <div class="selector-grid" style="margin-top: 8px;">
+        <div>
+          <label class="form-label" for="vol-base">Base</label>
+          <select id="vol-base" class="vd-select">
+            <option value="prescrito">Prescrito</option>
+            <option value="executado">Executado</option>
+          </select>
+        </div>
+        <div>
+          <label class="form-label" for="vol-view">Visualização</label>
+          <select id="vol-view" class="vd-select">
+            <option value="grafico">Gráfico de barras</option>
+            <option value="cards">Cards numéricos</option>
+          </select>
+        </div>
+      </div>
+      <div id="vol-alertas" style="margin-top: 16px;"></div>
+      <div class="vd-card" style="margin-top: 16px;">
+        <div style="font-size: 14px; font-weight: 700; color: #FFC93C; margin-bottom: 12px;">
+          Volume por grupo muscular
+        </div>
+        <div id="vol-grafico"></div>
+        <div id="vol-cards" style="display:none; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px;"></div>
+      </div>
+      <div class="vd-card" style="margin-top: 16px;">
+        <div style="font-size: 14px; font-weight: 700; color: #FFC93C; margin-bottom: 12px;">
+          Detalhamento
+        </div>
+        <div id="vol-tabela"></div>
+      </div>
+    </section>
+
+    <section id="screen-vd93" class="screen">
+<div class="ag-head"><button id="vd93-voltar" class="ag-muted" aria-label="Voltar">←</button><div style="flex:1;padding-left:6px"><small>V.DIAS</small><b>Minha agenda</b><small style="display:block;color:#FFC93C;font-size:11px">Index R4.8.29 · GS <?= vdiasBuild ?></small></div><button id="vd93-novo">+ Novo</button></div>
+<div class="ag-body"><div>
+<div class="ag-tabs" id="vd93-controles"><button id="vd93-dia">Dia</button><button id="vd93-semana">Semana</button><button id="vd93-mes">Mês</button></div>
+<div class="ag-row"><button class="ag-muted" style="font-size:13px" id="vd93-hoje">Hoje</button><button class="ag-muted" id="vd93-ant" aria-label="Anterior">‹</button><input type="date" class="vd-input" id="vd93-data" aria-label="Data da agenda"><button class="ag-muted" id="vd93-prox" aria-label="Próximo">›</button><button class="ag-muted" id="vd93-atualizar" aria-label="Atualizar">↻</button></div>
+<button id="vd93-proximo" type="button"></button><div id="vd93-resumo" aria-live="polite"></div><div id="vd93-balanco"></div>
+<div id="vd934-paineis"><div class="ag-tools"><button id="vd93-togglef" aria-expanded="false">Filtros</button><label><input type="checkbox" id="vd93-livres">Livres</label><button id="vd93-card" disabled>Baixar</button><button id="vd93-togglej" aria-expanded="false">Ajustes</button></div><small id="vd93-cardmsg" role="status"></small><div id="vd933-filtros" hidden><label>Aluno / compromisso<input class="vd-input" id="vd93-fnome" placeholder="Buscar nome"></label><label>Academia<input class="vd-input" id="vd93-flocal" placeholder="Buscar local"></label><label>Situação<select class="vd-input" id="vd93-fstatus"><option value="">Todas</option><option>Agendado</option><option>Realizado</option><option>Falta</option><option>Cancelado</option><option>Reagendado</option><option>Avulso</option></select></label><button type="button" class="btn-ghost-sm" id="vd93-limparf">Limpar filtros</button></div><div id="vd934-jornada" hidden>
+<details id="vd1462-calendario" class="vd1462-grupo"><summary>Calendário Profissional</summary>
+<div class="vd1462-grid"><label>Ano<input id="vd1462-ano" type="number" min="2000" max="2199" class="vd-input"></label>
+<button id="vd1462-carregar" class="btn-outline-gold" type="button">Carregar ano</button></div>
+<p id="vd1462-nacionais"></p><p>Cadastre feriados locais, pontos facultativos, descansos e interrupções. Para descansos, informe a data real da comunicação.</p>
+<label><input id="vd1463-publicar" type="checkbox" disabled> Publicar feriados estaduais e municipais no painel do aluno</label>
+<p>Férias e descansos cadastrados aqui permanecem como configuração administrativa/contratual. Para avisar alunos, use Visibilidade no compromisso da Agenda Google profissional. Confira os feriados sugeridos.</p>
+<button id="vd1463-sugerir-locais" type="button" class="btn-outline-gold" disabled>Acrescentar sugestões de Itabirito</button><div id="vd1462-itens"></div><button id="vd1462-novo" class="btn-outline-gold" type="button" disabled>Adicionar entrada</button>
+<button id="vd1462-salvar" class="btn-gold" type="button" disabled>Salvar calendário</button><p id="vd1462-cal-status" role="status"></p></details><div class="vd-card" style="margin-bottom:12px"><strong>Google Agenda</strong><p style="font-size:12px;color:#bbb">Lembrete pelo Google Agenda 30 minutos antes de cada atendimento. E-mails da agenda desativados no V.DIAS.</p><p id="vd945-status" role="status" style="font-size:12px">Sincronização dos próximos 60 dias.</p><p style="font-size:13px">Férias de dia inteiro no Google suspendem horários fixos futuros ainda ausentes do Google. Confira as aulas já marcadas. A publicação de eventos Google é feita no próprio compromisso.</p><button type="button" class="btn-outline-gold" id="conferir488">Conferir férias sem alterar</button><div id="ferias488"></div><button type="button" class="btn-outline-gold" id="vd945-sync">Sincronizar agora</button><button type="button" class="btn-outline-gold" id="vd421-publicados">Avisos publicados aos alunos</button></div><label>Início da jornada<input type="time" class="vd-input" id="vd93-jinicio" value="07:00"></label><label>Fim da jornada<input type="time" class="vd-input" id="vd93-jfim" value="19:00"></label><label>Início da pausa<input type="time" class="vd-input" id="vd93-pinicio" value="12:00"></label><label>Fim da pausa<input type="time" class="vd-input" id="vd93-pfim" value="14:00"></label><button type="button" class="btn-outline-gold" id="vd93-salvarj">Salvar jornada</button><small id="vd93-msgj" role="status"></small></div></div><p id="vd93-msg" role="status"></p><details id="vd93-cal-periodo"></details></div>
+<div><form class="vd-card" id="vd93-form" hidden><strong id="vd93-ftitulo"></strong><label>Nome<input class="vd-input" id="vd93-nome" required maxlength="120"></label><label>Local<input class="vd-input" id="vd93-local" required maxlength="120"></label><label>Data<input class="vd-input" type="date" id="vd93-fdata" required></label><label>Hora<input class="vd-input" type="time" id="vd93-fhora" required></label><label>Duração (min)<input class="vd-input" type="number" id="vd93-fdur" min="15" max="180" required></label><fieldset id="vd93-aviso" hidden>
+<legend>Visibilidade no calendário</legend>
+<label>Quem pode ver?
+<select id="vd93-publico" class="vd-input">
+<option value="privado">🔒 Privado — somente treinador</option>
+<option value="todos">👥 Todos os alunos</option>
+<option value="presencial">🏋️ Somente presenciais</option>
+<option value="consultoria">📱 Somente consultoria</option>
+<option value="especificos">👤 Selecionar alunos específicos</option>
+</select></label>
+<div id="vd93-publicacao" hidden>
+<div id="vd93-destinos" hidden>
+<label>Buscar aluno<input id="vd93-busca" class="vd-input" type="search" autocomplete="off" placeholder="Nome ou código"></label>
+<div id="vd93-pessoas"></div><small id="vd93-contagem" aria-live="polite"></small>
+</div>
+<label>Mostrar a partir de<input type="date" id="vd93-inicio" class="vd-input"></label>
+<label>Aviso para o aluno<textarea id="vd93-texto" class="vd-input" maxlength="220" rows="3" placeholder="Ex. Neste dia, o atendimento termina às 16h."></textarea></label>
+<small>O aluno verá apenas este aviso, a data e o horário no calendário, até o fim do dia do compromisso.</small>
+</div>
+</fieldset><small id="vd93-erro" role="alert"></small>
+<button class="btn-outline-gold" type="submit">Salvar</button><button class="btn-ghost-sm" type="button" id="vd93-fcancel">Voltar</button></form><div id="vd93-grade" hidden></div><button id="vd93-todos" class="ag-muted" hidden></button><div id="vd93-dias"></div></div></div></section>
+<section id="screen-vd91-horarios" class="screen">
+ <div class="nav-header"><button type="button" class="btn-ghost-sm" id="vd91-voltar">← Voltar</button><span class="nav-title">Horários contratados</span></div>
+ <div class="vd-card"><strong id="vd91-nome"></strong><p class="form-label" id="vd91-codigo"></p><p style="font-size:12px;color:var(--text-muted)">Atendimentos semanais, independentes da frequência de treino.</p><label><input type="checkbox" id="vd91-inativos"> Mostrar inativos</label><div id="vd91-lista" aria-live="polite"></div><button type="button" class="btn-outline-gold" id="vd91-recarregar">Atualizar horários</button></div>
+ <form id="vd91-form" class="vd-card"><h3 id="vd91-titulo" style="color:var(--accent);margin-top:0">Novo horário</h3>
+ <div id="vd91-lote"><p class="form-label">Selecione os dias contratados</p><div id="vd91-dias" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(72px,1fr));gap:8px;margin-bottom:14px"></div><div class="form-group"><label class="form-label" for="vd91-localPadrao">Academia padrão (opcional)</label><input class="vd-input" id="vd91-localPadrao" maxlength="120" placeholder="Aplicar aos dias selecionados"></div><div id="vd91-itens"></div></div>
+ <div id="vd91-individual" hidden> <div class="form-group"><label class="form-label" for="vd91-dia">Dia da semana</label><select class="vd-select" id="vd91-dia"><option>Segunda-feira</option><option>Terça-feira</option><option>Quarta-feira</option><option>Quinta-feira</option><option>Sexta-feira</option><option>Sábado</option><option>Domingo</option></select></div>
+ <div class="selector-grid"><div><label class="form-label" for="vd91-hora">Início</label><input class="vd-input" id="vd91-hora" type="time" required></div><div><label class="form-label" for="vd91-duracao">Duração (min)</label><input class="vd-input" id="vd91-duracao" type="number" min="15" max="180" step="1" value="60" required></div></div>
+ <div class="form-group"><label class="form-label" for="vd91-academia">Academia / local</label><input class="vd-input" id="vd91-academia" maxlength="120" required></div>
+ </div>
+ <div class="form-group"><label class="form-label" for="vd91-inicioVigencia">Início da vigência</label><input class="vd-input" id="vd91-inicioVigencia" type="date" required></div>
+ <div class="form-group"><label class="form-label" for="vd91-fimVigencia">Fim da vigência (opcional)</label><input class="vd-input" id="vd91-fimVigencia" type="date"></div>
+ <div class="form-group"><label class="form-label" for="vd91-status">Status</label><select class="vd-select" id="vd91-status"><option>Ativo</option><option>Inativo</option></select></div>
+ <p id="vd91-msg" role="status" style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px"></p><button class="btn-gold" type="submit">SALVAR HORÁRIOS</button><button class="btn-ghost-sm" type="button" id="vd91-limpar">Novo horário / cancelar edição</button></form>
+ </section>
+ <section id="screen-editar-aluno" class="screen">
+      <div class="nav-header">
+        <button type="button" class="btn-ghost-sm btn-back" data-target="screen-coach-painel">← Cancelar</button>
+        <span class="nav-title">Editar Aluno</span>
+        <div style="width: 50px;"></div>
+      </div>
+      <form id="form-editar-aluno" class="vd-card">
+        <div class="form-group">
+          <label class="form-label" for="edit-nome">Nome Completo *</label>
+          <input type="text" id="edit-nome" class="vd-input" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="edit-codigo">Código (somente leitura)</label>
+          <input type="text" id="edit-codigo" class="vd-input mono-code" readonly style="background: #181818; color: #FFC93C;">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="edit-whatsapp">WhatsApp</label>
+          <input type="tel" id="edit-whatsapp" class="vd-input" placeholder="DDD ou + código do país" autocomplete="tel" maxlength="32">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="edit-email">E-mail do aluno (opcional)</label><input type="email" id="edit-email" class="vd-input" maxlength="254" autocomplete="off" placeholder="aluno@exemplo.com"><small id="edit-email-status" style="display:block;margin-top:5px;color:#FFC93C">Necessário para confirmação das avaliações.</small></div><div class="form-group"><label class="form-label" for="edit-objetivo">Objetivo</label>
+        <div class="form-group">
+          <label class="form-label" for="edit-objetivo">Objetivo</label>
+          <input type="text" id="edit-objetivo" class="vd-input">
+        </div>
+        <div class="selector-grid">
+          <div>
+            <label class="form-label" for="edit-nivel">Nível</label>
+            <select id="edit-nivel" class="vd-select">
+              <option value="Iniciante">Iniciante</option>
+              <option value="Intermediário">Intermediário</option>
+              <option value="Avançado">Avançado</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="edit-freq">Frequência</label>
+            <select id="edit-freq" class="vd-select">
+              <option value="1">1x / sem</option>
+              <option value="2">2x / sem</option>
+              <option value="3">3x / sem</option>
+              <option value="4">4x / sem</option>
+              <option value="5">5x / sem</option>
+              <option value="6">6x / sem</option>
+              <option value="7">7x / sem</option>
+            </select>
+          </div>
+        </div>
+                <div class="form-group">
+          <label class="form-label" for="edit-tipo">Tipo de Atendimento</label>
+          <select id="edit-tipo" class="vd-select">
+            <option value="Consultoria">Consultoria (online)</option>
+            <option value="Presencial">Presencial</option>
+          </select>
+          <label style="display:flex;align-items:center;gap:8px;margin-top:10px"><input type="checkbox" style="width:18px;height:18px" id="edit-teste463"> Aluno de teste · excluir dos indicadores de treino</label>
+        </div>
+        <div class="form-group vd-card">
+          <label class="form-label" for="vd951-meta">Meta semanal de treinamento</label>
+          <select id="vd951-meta" class="vd-select"><option value="">Não definida</option><option value="1">1 sessão(ões) / semana</option><option value="2">2 sessão(ões) / semana</option><option value="3">3 sessão(ões) / semana</option><option value="4">4 sessão(ões) / semana</option><option value="5">5 sessão(ões) / semana</option><option value="6">6 sessão(ões) / semana</option><option value="7">7 sessão(ões) / semana</option></select>
+          <p id="vd951-info" style="font-size:12px;color:var(--text-muted)" aria-live="polite"></p>
+          <button type="button" class="btn-outline-gold" id="vd951-salvar" disabled>Salvar meta semanal</button>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="edit-status">Status</label>
+          <select id="edit-status" class="vd-select">
+            <option value="Ativo">Ativo</option>
+            <option value="Pausado">Pausado</option>
+            <option value="Encerrado">Encerrado</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="edit-obs">Observações</label>
+          <textarea id="edit-obs" class="vd-textarea" rows="3"></textarea>
+        </div>
+        <button type="button" class="btn-outline-gold" id="vd91-editar" style="margin-bottom:12px">GERENCIAR HORÁRIOS CONTRATADOS</button>
+        <button type="submit" class="btn-gold" id="btn-submit-edit-aluno">SALVAR ALTERAÇÕES</button>
+      </form>
+    </section>
+
+    <section id="screen-comparar" class="screen">
+      <div class="nav-header">
+        <button type="button" class="btn-ghost-sm btn-back" data-target="screen-coach-painel">← Voltar</button>
+        <span class="nav-title">Comparar Semanas</span>
+        <div style="text-align: right;">
+          <div id="cmp-aluno-nome" style="font-weight: 700; font-size: 14px;">Aluno</div>
+          <div id="cmp-aluno-codigo" class="mono-code" style="font-size: 12px;">VD-XXXX</div>
+        </div>
+      </div>
+      <div class="selector-grid">
+        <div>
+          <label class="form-label" for="cmp-semana-a">Semana A</label>
+          <select id="cmp-semana-a" class="vd-select">
+            <option value="1">Semana 1</option>
+            <option value="2">Semana 2</option>
+            <option value="3">Semana 3</option>
+            <option value="4">Semana 4</option>
+            <option value="5">Semana 5</option>
+            <option value="6">Semana 6</option>
+            <option value="7">Semana 7</option>
+            <option value="8">Semana 8</option>
+            <option value="9">Semana 9</option>
+          </select>
+        </div>
+        <div>
+          <label class="form-label" for="cmp-semana-b">Semana B</label>
+          <select id="cmp-semana-b" class="vd-select">
+            <option value="1">Semana 1</option>
+            <option value="2">Semana 2</option>
+            <option value="3">Semana 3</option>
+            <option value="4" selected>Semana 4</option>
+            <option value="5">Semana 5</option>
+            <option value="6">Semana 6</option>
+            <option value="7">Semana 7</option>
+            <option value="8">Semana 8</option>
+            <option value="9">Semana 9</option>
+          </select>
+        </div>
+      </div>
+      <div class="selector-grid" style="margin-top: 8px;">
+        <div>
+          <label class="form-label" for="cmp-base">Base</label>
+          <select id="cmp-base" class="vd-select">
+            <option value="executado">Executado</option>
+            <option value="prescrito">Prescrito</option>
+          </select>
+        </div>
+        <div>
+          <label class="form-label" for="cmp-aba">Visão</label>
+          <select id="cmp-aba" class="vd-select">
+            <option value="grupo">Volume por grupo</option>
+            <option value="exercicio">Carga por exercício</option>
+          </select>
+        </div>
+      </div>
+      <div id="cmp-totais" style="margin-top: 16px;"></div>
+      <div id="cmp-conteudo" style="margin-top: 16px;"></div>
+    </section>
+
+    <section id="screen-vd834" class="screen"><button type="button" class="btn-ghost-sm" onclick="navigateTo(vd834CoachMode?'screen-coach-painel':'screen-aluno-plano')">← Voltar</button><h2 id="vd142-title" style="color:var(--accent-text)">Pagamentos</h2><div id="vd142-admin" hidden><p class="vdComIntro">Acompanhe recebimentos e organize seus serviços em um só lugar.</p><nav class="vdComNav" aria-label="Gestão comercial"><button type="button" onclick="vdComTab('pag')">Recebimentos</button><button type="button" onclick="vdComTab('plan')">Planos e valores</button><button type="button" onclick="vdComTab('contract')">Acordos por aluno</button><button type="button" onclick="vdComTab('pix')">Configurar PIX</button></nav><details id="vdComPlans" class="vd-card" ontoggle="if(this.open)vd141Abrir()"><summary>Planos e valores</summary><p>Valores por pessoa. Alterações não modificam pagamentos ou contratos existentes.</p><form id="vd141-form"><div id="vd141-list"></div><button id="vd141-save" class="btn-gold" disabled>Salvar tabela comercial</button></form></details><details id="vdComContracts" class="vd-card" ontoggle="if(this.open)vd142Open()"><summary>Planos contratados por aluno</summary><div id="vd142-host"></div></details></div><div id="vd13-pix" class="vd-card" hidden></div><div id="vd834-summary" class="vd-card"></div><button id="vd145toggle" type="button" class="btn-outline-gold" onclick="vd145Toggle()">+ Lançamento manual</button><form id="vd834-form" class="vd-card" onsubmit="vd834Salvar(event)"><input type="hidden" id="vd834-id"><label class="form-label">Aluno</label><select id="vd834-codigo" class="vd-select" required></select><label class="form-label">Descrição / mensalidade</label><input id="vd834-descricao" class="vd-input" required maxlength="120"><label class="form-label">Valor (R$)</label><input id="vd834-valor" class="vd-input" type="number" min="0.01" max="1000000" step="0.01" required><label class="form-label">Vencimento</label><input id="vd834-vencimento" class="vd-input" type="date" required><label class="form-label">Data de recebimento (vazio = em aberto)</label><input id="vd834-recebimento" class="vd-input" type="date"><label class="form-label">Forma de pagamento</label><select id="vd834-forma" class="vd-select"><option value="">Não recebido</option><option>Pix</option><option>Dinheiro</option><option>Cartão</option><option>Transferência</option><option>Outro</option></select><label class="form-label">Link HTTPS para pagamento (opcional)</label><input id="vd834-link" class="vd-input" type="url" maxlength="2048"><button id="vd834-save" class="btn-gold" style="margin-top:12px">Salvar pagamento</button><button type="button" class="btn-ghost-sm" onclick="vd834Limpar()">Limpar / cancelar edição</button></form><div id="vd834-list" aria-live="polite"></div></section>
+<section id="screen-vd833-aluno" class="screen"><div class="vd-card"><button class="btn-ghost-sm" onclick="navigateTo('screen-aluno-plano')">← Voltar</button><h2 id="vd833-titulo" style="color:#FFC93C"></h2><div id="vd833-aluno-result" aria-live="polite"></div></div></section>
+<section id="screen-vd833-coach" class="screen"><button class="btn-ghost-sm" onclick="navigateTo('screen-coach-painel')">← Voltar</button><h2 style="color:#FFC93C">Orientações</h2><form id="vd833-form" class="vd-card" onsubmit="vd833Salvar(event)"><input type="hidden" id="vd833-id"><label class="form-label" for="vd833-dest">Destinatário</label><select class="vd-select" id="vd833-dest"></select><label class="form-label" for="vd833-cat">Categoria</label><select class="vd-select" id="vd833-cat"><option>Treinamento</option><option>Recuperação</option><option>Sono</option><option>Hidratação</option><option>Comunicado</option><option>Outros</option></select><label class="form-label" for="vd833-nome">Título</label><input class="vd-input" id="vd833-nome" maxlength="120" required><label class="form-label" for="vd833-texto">Orientação</label><textarea class="vd-textarea" id="vd833-texto" rows="5" maxlength="5000" required></textarea><button class="btn-gold" id="vd833-save" type="submit">Salvar orientação</button><button class="btn-ghost-sm" type="button" onclick="vd833Limpar()">Limpar / cancelar edição</button></form><div id="vd833-coach-result" aria-live="polite"></div></section>
+<section id="screen-vd832" class="screen">
+      <div class="vd-card" style="padding:16px"><button type="button" onclick="vd832Voltar()" class="btn-card-edit-gray">← Voltar</button><h2 style="color:#D8B461;margin:16px 0">Minhas avaliações físicas</h2><div id="vd832-result" aria-live="polite"></div></div>
+    </section>
+    <section id="screen-evolucao" class="screen">
+      <div class="nav-header">
+        <button type="button" class="btn-ghost-sm" id="btn-evolucao-voltar">← Voltar</button>
+        <div style="text-align: center; flex: 1; padding: 0 6px;">
+          <h2 class="nav-title" style="margin: 0;">Evolução de carga</h2>
+          <div id="evolucao-subtitulo" style="font-size: 12px; color: #FFC93C; font-weight: 600; margin-top: 2px; display: none;"></div>
+        </div>
+        <div style="width: 48px;"></div>
+      </div>
+      <div id="vd45-consulta" hidden style="text-align:right;margin-bottom:8px"></div><div id="evolucao-header-info" style="margin-bottom: 16px; padding: 0 4px; display: none; justify-content: space-between; align-items: center;">
+        <span id="evolucao-aluno-nome" style="font-weight: 700; font-size: 15px; color: #F5F5F5;">Aluno</span>
+        <span id="evolucao-aluno-codigo" class="mono-code" style="font-size: 13px;">VD-XXXX</span>
+      </div>
+      
+      <div class="vd13-grid">
+        <div id="vd-calendario-frequencia" class="vd-card" style="display:none"></div>
+        <div class="vd13-principal">
+          <section class="vd-card" id="vd13-relatorio" hidden>
+            <div class="vd13-relatorio-topo">
+              <h3>Relatório de treino</h3>
+              <button type="button" class="btn-outline-gold" id="vd13-feedback-atalho">Enviar feedback</button>
+            </div>
+            <label class="form-label" id="vd13-sessao-label" for="vd13-sessao">Sessão executada</label>
+            <select class="vd-select" id="vd13-sessao"></select>
+            <div id="vd13-detalhe"></div>
+          </section>
+      <details class="vd-card" id="vd-treino-painel" hidden>
+        <summary>Recado para o próximo treino</summary>
+        <form id="vd-treino-form-coach">
+          <div id="vd-treino-modelos" aria-label="Modelos de recado">
+            <button type="button" class="btn-outline-gold" data-modelo="bem">Indo bem</button>
+            <button type="button" class="btn-outline-gold" data-modelo="ajuste">Precisa ajustar</button>
+            <button type="button" class="btn-outline-gold" data-modelo="retomada">Retomada</button>
+          </div>
+          <label class="form-label" for="vd-treino-texto">Recado para <strong id="vd-treino-destinatario"></strong></label>
+          <textarea class="vd-input" id="vd-treino-texto" rows="4" maxlength="600" required></textarea>
+          <button type="submit" class="btn-gold" id="vd-treino-enviar" disabled>Enviar recado</button>
+          <small id="vd-treino-status" role="status"></small>
+        </form>
+        <strong>Última resposta do aluno</strong>
+        <p id="vd-treino-ultimo" role="status"></p>
+      </details>
+      <details class="vd-card" id="vd08-feedback" hidden>
+        <summary>Feedback do treinador</summary>
+        <form id="vd08-form" hidden>
+          <div>Mensagem para <strong id="vd08-destinatario"></strong></div>
+          <label class="form-label" for="vd-feedback-tom">Tom do feedback</label>
+          <select id="vd-feedback-tom" class="vd-select"><option>Direto e intenso</option><option>Acolhedor e próximo</option><option>Técnico e educativo</option><option>Reconhecimento e incentivo</option></select>
+          <label class="form-label" for="vd13-modelo">Mensagem pronta</label>
+          <select id="vd13-modelo" class="vd-select"><option value="">Escolher modelo</option></select>
+          <label class="form-label" for="vd08-texto">Texto do feedback</label>
+          <textarea id="vd08-texto" class="vd-input" rows="4" maxlength="1500" required></textarea>
+          <button type="submit" class="btn-gold" id="vd08-enviar">Enviar feedback</button>
+          <small id="vd08-status-envio" role="status"></small>
+        </form>
+        <div id="vd08-lista"></div>
+        <p id="vd08-status-lista" role="status"></p>
+        <button type="button" class="btn-outline-gold" id="vd08-mais" hidden>Ver anteriores</button>
+      </details>
+      <div id="evolucao-content"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TELA: AVALIAÇÃO FÍSICA ===== -->
+    <section id="screen-avaliacao" class="screen">
+      <div class="nav-header">
+        <button type="button" class="btn-ghost-sm" id="btn-aval-voltar">← Voltar</button>
+        <div style="text-align: right;">
+          <div id="aval-aluno-nome" style="font-weight: 700; font-size: 14px;">Aluno</div>
+          <div id="aval-aluno-codigo" class="mono-code" style="font-size: 12px;">VD-XXXX</div>
+        </div>
+      </div>
+
+      <div class="vd1010-tabs vdGestAvalTabs"><button type="button" id="vdGestOverview" class="btn-outline-gold" aria-pressed="false">RESUMO</button><button type="button" id="vd1010-edit" class="btn-outline-gold" aria-pressed="true">REALIZAR AVALIAÇÃO</button><button type="button" id="vd1010-show" class="btn-outline-gold" aria-pressed="false">COMPARAÇÃO / PROJEÇÃO</button><button type="button" id="vdGestHistory" class="btn-outline-gold" aria-pressed="false">HISTÓRICO / GRÁFICOS</button><button type="button" id="vdGestPhotos" class="btn-outline-gold" aria-pressed="false">FOTOS</button></div><div id="vdGestEmpty" class="aval-card" hidden>Nenhuma comparação disponível. Registre duas avaliações.</div><div id="vd1010-present" hidden></div>
+      <div id="vd106-layout"><div class="aval-card" id="vd106-form">
+        <h3>Nova avaliação</h3><div class="vd-card"><strong>Importar avaliação PDF</strong><p style="font-size:12px;color:var(--text-muted)">MFIT / texto selecionável. Confira os campos antes de salvar.</p><input id="vd10-file" type="file" accept="application/pdf" class="vd-input"><button type="button" id="vd10-read" class="btn-outline-gold" style="margin-top:8px">LER PDF</button><p id="vd10-status" style="font-size:12px" aria-live="polite"></p></div>
+
+        <div class="aval-linha">
+          <div>
+            <label class="form-label" for="aval-data">Data</label>
+            <input type="date" id="aval-data" class="vd-input">
+          </div>
+          <div>
+            <label class="form-label" for="aval-metodo">Método</label>
+            <select id="aval-metodo" class="vd-select">
+              <option value="dobras">Dobras (JP7)</option>
+              <option value="bioimpedancia">Bioimpedância</option><option value="importada">Importada — método não especificado</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="aval-linha">
+          <div>
+            <label class="form-label" for="aval-idade">Idade</label>
+            <input type="number" id="aval-idade" class="vd-input" min="10" max="100">
+          </div>
+          <div>
+            <label class="form-label" for="aval-sexo">Sexo</label>
+            <select id="aval-sexo" class="vd-select"><option value="">Não informado</option>
+              <option value="M">Masculino</option>
+              <option value="F">Feminino</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="aval-linha">
+          <div>
+            <label class="form-label" for="aval-peso">Peso (kg)</label>
+            <input type="number" id="aval-peso" class="vd-input" step="0.1" min="20" max="300">
+          </div>
+          <div>
+            <label class="form-label" for="aval-altura">Altura (cm)</label>
+            <input type="number" id="aval-altura" class="vd-input" min="100" max="250">
+          </div>
+        </div>
+
+        <details open style="margin:12px 0"><summary style="cursor:pointer;color:#FFC93C">Composição e perfil corporal (opcional)</summary><div class="aval-linha"><div><label class="form-label" for="aval-muscular-pct">Massa muscular esquelética (%)</label><input class="vd-input" type="number" min="0.1" max="100" step="0.1" id="aval-muscular-pct" placeholder="Valor medido"></div><div><label class="form-label" for="aval-porte-muscular">Desenvolvimento muscular aparente</label><select class="vd-select" id="aval-porte-muscular"><option value="">Automático</option><option value="1">Baixo</option><option value="2">Moderado</option><option value="3">Atlético</option><option value="4">Atlético avançado</option><option value="5">Hipertrofia acentuada</option></select></div></div><label class="form-label" for="aval-nivel-atividade">Nível de atividade física</label><select class="vd-select" id="aval-nivel-atividade"><option value="">Não informado</option><option value="1">Sedentário</option><option value="2">Pouco ativo</option><option value="3">Moderadamente ativo</option><option value="4">Muito ativo</option><option value="5">Atleta de alto rendimento</option></select><label class="form-label" for="aval-projecao-abdominal">Projeção abdominal (vista lateral)</label><select class="vd-select" id="aval-projecao-abdominal"><option value="">Automático — conforme medidas</option><option value="1">Plano</option><option value="2">Discreta</option><option value="3">Moderada</option><option value="4">Acentuada</option><option value="5">Muito acentuada</option></select><small>Perfil visual estimado. Atividade física não altera o corpo automaticamente.</small></details><details open style="margin:12px 0"><summary style="cursor:pointer;color:#FFC93C">Avaliação postural (opcional)</summary><small>Registro visual informado pelo treinador; não altera medidas ou cálculos.</small><div id="vd39-postura"></div></details>
+        <div id="aval-bloco-dobras">
+          <h4>Dobras cutâneas (mm)</h4>
+          <div class="aval-grid-dobras">
+            <div><label class="form-label" for="aval-d-peitoral">Peitoral</label><input type="number" id="aval-d-peitoral" class="vd-input" step="0.1" min="0" max="80"></div>
+            <div><label class="form-label" for="aval-d-axilar">Axilar</label><input type="number" id="aval-d-axilar" class="vd-input" step="0.1" min="0" max="80"></div>
+            <div><label class="form-label" for="aval-d-triceps">Tríceps</label><input type="number" id="aval-d-triceps" class="vd-input" step="0.1" min="0" max="80"></div>
+            <div><label class="form-label" for="aval-d-subescapular">Subescap.</label><input type="number" id="aval-d-subescapular" class="vd-input" step="0.1" min="0" max="80"></div>
+            <div><label class="form-label" for="aval-d-abdominal">Abdominal</label><input type="number" id="aval-d-abdominal" class="vd-input" step="0.1" min="0" max="80"></div>
+            <div><label class="form-label" for="aval-d-suprailiaca">Suprailíaca</label><input type="number" id="aval-d-suprailiaca" class="vd-input" step="0.1" min="0" max="80"></div>
+            <div><label class="form-label" for="aval-d-coxa">Coxa</label><input type="number" id="aval-d-coxa" class="vd-input" step="0.1" min="0" max="80"></div>
+          </div>
+        </div>
+
+        <div id="aval-bloco-bio" style="display:none;">
+          <h4>Bioimpedância</h4>
+          <div>
+            <label class="form-label" for="aval-bio-percentual">% de gordura informado</label>
+            <input type="number" id="aval-bio-percentual" class="vd-input" step="0.1" min="1" max="60">
+          </div>
+        </div>
+
+        <h4>Circunferências (cm)</h4>
+        <div class="aval-grid-circ">
+          <div><label class="form-label" for="aval-c-pescoco">Pescoço</label><input type="number" id="aval-c-pescoco" class="vd-input" step="0.1" min="0" max="100"></div>
+          <div><label class="form-label" for="aval-c-ombros">Ombros</label><input type="number" id="aval-c-ombros" class="vd-input" step="0.1" min="0" max="200"></div>
+          <div><label class="form-label" for="aval-c-torax">Tórax</label><input type="number" id="aval-c-torax" class="vd-input" step="0.1" min="0" max="200"></div>
+          <div><label class="form-label" for="aval-c-braco-esq">Braço E</label><input type="number" id="aval-c-braco-esq" class="vd-input" step="0.1" min="0" max="100"></div>
+          <div><label class="form-label" for="aval-c-antebraco-esq">Antebraço E</label><input type="number" id="aval-c-antebraco-esq" class="vd-input" step="0.1" min="0" max="100"></div>
+          <div><label class="form-label" for="aval-c-braco-dir">Braço D</label><input type="number" id="aval-c-braco-dir" class="vd-input" step="0.1" min="0" max="100"></div>
+          <div><label class="form-label" for="aval-c-antebraco-dir">Antebraço D</label><input type="number" id="aval-c-antebraco-dir" class="vd-input" step="0.1" min="0" max="100"></div>
+          <div><label class="form-label" for="aval-c-cintura">Cintura</label><input type="number" id="aval-c-cintura" class="vd-input" step="0.1" min="0" max="200"></div>
+          <div><label class="form-label" for="aval-c-abdomen">Abdômen</label><input type="number" id="aval-c-abdomen" class="vd-input" step="0.1" min="0" max="200"></div>
+          <div><label class="form-label" for="aval-c-quadril">Quadril</label><input type="number" id="aval-c-quadril" class="vd-input" step="0.1" min="0" max="200"></div>
+          <div><label class="form-label" for="aval-c-coxa-esq">Coxa E</label><input type="number" id="aval-c-coxa-esq" class="vd-input" step="0.1" min="0" max="150"></div>
+          <div><label class="form-label" for="aval-c-coxa-dir">Coxa D</label><input type="number" id="aval-c-coxa-dir" class="vd-input" step="0.1" min="0" max="150"></div>
+          <div><label class="form-label" for="aval-c-pant-esq">Pant. E</label><input type="number" id="aval-c-pant-esq" class="vd-input" step="0.1" min="0" max="100"></div>
+          <div><label class="form-label" for="aval-c-pant-dir">Pant. D</label><input type="number" id="aval-c-pant-dir" class="vd-input" step="0.1" min="0" max="100"></div>
+        </div>
+
+        <div style="margin-top: 14px;">
+          <label class="form-label" for="aval-observacoes">Observações</label>
+          <textarea id="aval-observacoes" class="vd-textarea" rows="2"></textarea>
+        </div>
+
+        <button type="button" class="btn-gold" id="btn-salvar-avaliacao" style="margin-top: 16px;">SALVAR AVALIAÇÃO</button>
+        <div id="aval-msg" style="font-size: 12px; margin-top: 10px; color: #9A9A9A; text-align: center;"></div>
+      </div>
+
+      <aside class="aval-card" id="vd106-preview"><h3>Prévia anatômica ao vivo</h3><select id="vd106-view" class="vd-select" aria-label="Vista anatômica" title="Gire com as setas ou arraste horizontalmente em zoom 1×"><option value="0">Frontal</option><option value="1">Lateral</option><option value="2">Posterior</option><option value="3">Lateral esquerda</option></select><label for="vd106-reference" style="display:block;margin-top:8px">Comparar com avaliação</label><select id="vd106-reference" class="vd-select"><option value="">Sem comparação</option></select><div class="vd106-models"><div id="vd106-old" hidden><canvas id="vd106-old-canvas" width="360" height="650"></canvas><small id="vd106-old-label"></small></div><div><canvas id="vd106-canvas" width="360" height="650" hidden></canvas><small>Medidas atuais</small></div></div><p id="vd106-status" role="status">Selecione o sexo na avaliação.</p><p class="vd106-note">Simulação proporcional das circunferências digitadas, sem salvar. Campos vazios mantêm a base. Na lateral, braços sem ajuste e média das pernas.</p></aside></div>
+            <div class="aval-card" id="aval-silhueta-card">
+        <h3>Evolução Corporal</h3>
+        <div class="aval-linha" style="margin-bottom: 14px;">
+          <div>
+            <label class="form-label" for="silhueta-data-a">Avaliação inicial</label>
+            <select id="silhueta-data-a" class="vd-select"></select>
+          </div>
+          <div>
+            <label class="form-label" for="silhueta-data-b">Comparativa</label>
+            <select id="silhueta-data-b" class="vd-select"></select>
+          </div>
+        </div>
+        <div id="silhueta-conteudo"></div>
+      </div>
+      <div class="aval-card" id="vd106-history">
+        <h3>Evolução</h3>
+        <div id="aval-resumo" class="aval-resumo"></div>
+        <div id="aval-graficos"></div>
+        <div id="aval-historico"></div>
+      </div>
+    </section>
+
+    <!-- ===== TELA: ANAMNESE (TREINADOR) ===== -->
+    <section id="screen-anamnese" class="screen">
+      <div class="nav-header">
+        <button type="button" class="btn-ghost-sm" id="btn-anamnese-voltar">← Voltar</button>
+        <div style="text-align: right;">
+          <div id="anam-aluno-nome" style="font-weight: 700; font-size: 14px;">Aluno</div>
+          <div id="anam-aluno-codigo" class="mono-code" style="font-size: 12px;">VD-XXXX</div>
+        </div>
+      </div>
+      <div id="anam-conteudo"></div>
+    </section>
+
+    <!-- ===== TELA: ANAMNESE PÚBLICA (ALUNO) ===== -->
+    <section id="screen-anamnese-publica" class="screen">
+      <div id="anam-publica-boasvindas" style="display:none;">
+        <div style="text-align:center; padding: 32px 0 24px;">
+          <h1 class="vd-brand-title" style="font-size: 34px;">V.DIAS</h1>
+          <div class="vd-subtitle" style="margin-bottom: 0;">Consultoria de Treinamento Físico</div>
+        </div>
+
+        <div class="vd-card" style="border-left: 3px solid #FFC93C;">
+          <div style="font-size: 16px; font-weight: 700; color: #FFC93C; margin-bottom: 10px;">
+            Seja muito bem-vindo!
+          </div>
+          <div style="font-size: 14px; line-height: 1.7; color: #D0D0D0;">
+            Você agora faz parte do time V.DIAS. Acredito que cuidar do corpo e da saúde
+            também é um ato de fé. O corpo é morada da nossa alma — e o que fazemos com ele
+            revela o que valorizamos. Por isso, aqui não se trata apenas de carga e repetição.
+            Trata-se de constância, de caráter e de honra ao compromisso que você assumiu
+            consigo mesmo. A partir de hoje, seu treino deixa de ser tentativa e passa a ser método.
+          </div>
+        </div>
+
+        <div class="vd-card">
+          <div style="font-size: 13px; font-weight: 700; color: #F5F5F5; margin-bottom: 12px;">
+            O que acontece agora
+          </div>
+          <div style="display: flex; gap: 12px; margin-bottom: 14px;">
+            <div style="font-size: 18px; line-height: 1; color: #FFC93C; font-weight: 800;">1</div>
+            <div style="font-size: 13px; line-height: 1.55; color: #9A9A9A;">
+              <b style="color:#F5F5F5;">Preencha a anamnese</b> — são 5 etapas, cerca de 8 minutos.
+              É o que me permite montar seu treino com segurança.
+            </div>
+          </div>
+          <div style="display: flex; gap: 12px; margin-bottom: 14px;">
+            <div style="font-size: 18px; line-height: 1; color: #FFC93C; font-weight: 800;">2</div>
+            <div style="font-size: 13px; line-height: 1.55; color: #9A9A9A;">
+              <b style="color:#F5F5F5;">Eu monto seu plano</b> — analiso suas respostas e prescrevo
+              o treino personalizado.
+            </div>
+          </div>
+          <div style="display: flex; gap: 12px;">
+            <div style="font-size: 18px; line-height: 1; color: #FFC93C; font-weight: 800;">3</div>
+            <div style="font-size: 13px; line-height: 1.55; color: #9A9A9A;">
+              <b style="color:#F5F5F5;">Você recebe o link do app e seu código</b> — com eles
+              você entra, vê o treino do dia e registra cada série.
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="btn-gold" id="btn-anam-comecar" style="margin-top: 8px;">
+          COMEÇAR A ANAMNESE
+        </button>
+
+        <div style="text-align: center; margin-top: 18px;">
+          <span style="font-size: 11px; color: #666; line-height: 1.5;">
+            Qualquer dúvida, fale comigo no WhatsApp pelo botão no rodapé.
+          </span>
+        </div>
+      </div>
+
+      <div id="anam-publica-form" style="display:none;">
+        <div style="margin-bottom: 8px;">
+          <button type="button" id="btn-anam-voltar-boas" style="background: none; border: none; color: #7A7A7A; font-size: 12px; cursor: pointer; padding: 6px 0; text-decoration: underline;">
+            ← ver instruções novamente
+          </button>
+        </div>
+        <div class="anam-publico-header" style="padding-top: 8px;">
+          <h1>V.DIAS</h1>
+          <p>Anamnese — Avaliação inicial de saúde</p>
+        </div>
+        <div id="anam-publica-conteudo"></div>
+      </div>
+    </section>
+
+    <div id="presc-catalogo-overlay" style="position: fixed; inset: 0; background: rgba(0,0,0,0.92); z-index: 9998; display: none; flex-direction: column;">
+      <div style="background: #0d0d0d; border-bottom: 1px solid #2a2a2a; padding: 14px 16px; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0;">
+        <span style="font-size: 14px; font-weight: 700; color: #FFC93C;">Catálogo de Prescrições</span>
+        <button type="button" id="btn-presc-catalogo-fechar" style="background: none; border: none; color: #9A9A9A; font-size: 24px; cursor: pointer; line-height: 1; padding: 0 4px;">×</button>
+      </div>
+
+      <div style="padding: 12px 16px; flex-shrink: 0;">
+        <input type="text" id="presc-catalogo-busca" class="vd-input" placeholder="Buscar problema ou tratamento..." style="margin-bottom: 8px;">
+        <div class="filtro-tipo" id="presc-catalogo-filtro" style="margin-bottom: 8px;">
+          <button type="button" class="on" data-cat="">Todos</button>
+          <button type="button" data-cat="Musculação">Musculação</button>
+          <button type="button" data-cat="Funcional">Funcional</button>
+          <button type="button" data-cat="Preparação Física">Prep. Física</button>
+          <button type="button" data-cat="Fisioterapêutico">Fisio</button>
+        </div>
+        <select id="presc-catalogo-problema" class="vd-select" style="font-size: 13px; padding: 10px 12px;">
+          <option value="">Todos os problemas</option>
+        </select>
+      </div>
+
+      <div id="presc-catalogo-lista" style="flex: 1; overflow-y: auto; padding: 0 16px 24px 16px;"></div>
+    </div>
+    <div id="catalogo-modal-overlay" style="position: fixed; inset: 0; background: rgba(0,0,0,0.85); z-index: 9999; display: none; align-items: center; justify-content: center; padding: 20px;">
+      <div style="background: #121212; border: 1px solid #2a2a2a; border-radius: 18px; width: 100%; max-width: 460px; max-height: calc(100vh - 40px); overflow-y: auto; padding: 22px 20px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+          <h2 id="catalogo-modal-titulo" style="font-size: 17px; font-weight: 700; color: #FFC93C; margin: 0;">Nova condição</h2>
+          <button type="button" id="btn-catalogo-modal-fechar" style="background: none; border: none; color: #7A7A7A; font-size: 22px; cursor: pointer; line-height: 1; padding: 0 4px;">×</button>
+        </div>
+
+        <input type="hidden" id="catalogo-edit-id">
+
+        <div class="form-group">
+          <label class="form-label" for="catalogo-categoria">Categoria *</label>
+          <select id="catalogo-categoria" class="vd-select">
+            <option value="Musculação">Musculação</option>
+            <option value="Funcional">Funcional</option>
+            <option value="Preparação Física">Preparação Física</option>
+            <option value="Fisioterapêutico">Fisioterapêutico</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="catalogo-problema">Problema *</label>
+          <textarea id="catalogo-problema" class="vd-textarea" rows="2" placeholder="Ex: Tendinopatia patelar em saltadores"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="catalogo-tratamento">Tratamento *</label>
+          <textarea id="catalogo-tratamento" class="vd-textarea" rows="6" placeholder="Exercícios, séries, repetições, frequência e progressão..."></textarea>
+        </div>
+
+        <div id="catalogo-modal-erro" style="color: #FF6B6B; font-size: 12px; margin-bottom: 12px; display: none;"></div>
+
+        <button type="button" class="btn-gold" id="btn-catalogo-salvar" style="margin-bottom: 10px;">SALVAR</button>
+        <button type="button" class="btn-outline-gold" id="btn-catalogo-cancelar">CANCELAR</button>
+      </div>
+    </div>
+    <div class="conclusao-overlay" id="conclusao-overlay">
+      <div class="conclusao-card" id="conclusao-card">
+        <div style="text-align: center; font-size: 40px; margin-bottom: 8px;">🏆</div>
+        <h2 class="conclusao-titulo">Treino concluído</h2>
+        <p class="conclusao-sub" id="conclusao-sub">Semana 1 · Sessão A</p>
+        <div class="conclusao-grid">
+          <div class="conclusao-stat">
+            <div class="conclusao-stat-val" id="conclusao-series">0</div>
+            <div class="conclusao-stat-lbl">Séries</div>
+          </div>
+          <div class="conclusao-stat">
+            <div class="conclusao-stat-val" id="conclusao-volume">0</div>
+            <div class="conclusao-stat-lbl">Volume (kg)</div>
+          </div>
+          <div class="conclusao-stat">
+            <div class="conclusao-stat-val" id="conclusao-exercicios">0</div>
+            <div class="conclusao-stat-lbl">Exercícios</div>
+          </div>
+          <div class="conclusao-stat">
+            <div class="conclusao-stat-val" id="conclusao-duracao">0min</div>
+            <div class="conclusao-stat-lbl">Duração</div>
+          </div>
+        </div>
+        <div id="conclusao-offline-box" style="display: none;" class="conclusao-offline">
+          ⚠️ Sem conexão — os registros ficaram salvos no aparelho e serão enviados automaticamente quando a internet voltar.
+        </div>
+        <div class="conclusao-msg" id="conclusao-msg-box">
+          <div id="conclusao-msg-texto">Carregando mensagem...</div>
+          <div class="conclusao-msg-autor">— Treinador Dias</div>
+        </div>
+        <button type="button" class="btn-gold" id="btn-proxima-sessao" style="display: none; margin-bottom: 10px;">IR PARA SESSÃO B</button>
+        <button type="button" class="btn-outline-gold" id="btn-fechar-conclusao">VOLTAR AO INÍCIO</button>
+      </div>
+    </div>
+
+    <dialog class="dialog" id="dialog-aceite" style="width: min(520px, calc(100vw - 32px)); max-height: calc(100vh - 32px); margin: auto; padding: 0; border: 1px solid #2a2a2a; border-radius: 18px; background: #121212; color: #F5F5F5; box-shadow: 0 20px 50px rgba(0,0,0,0.6);">
+      <div style="max-height: 80vh; display: flex; flex-direction: column; padding: 24px;">
+        <div style="padding-bottom: 12px; border-bottom: 1px solid rgba(255,201,60,0.2); margin-bottom: 14px;">
+          <h2 style="font-size: 17px; font-weight: 700; margin: 0 0 4px 0; color: #FFC93C;">
+            Antes de iniciar o treino
+          </h2>
+          <p style="font-size: 12px; color: #9A9A9A; margin: 0;">
+            Leia com atenção. É rápido e importante.
+          </p>
+        </div>
+        <div style="overflow-y: auto; flex: 1; padding-right: 4px;">
+          <p style="font-size: 13px; line-height: 1.6; color: #D0D0D0; margin: 0 0 14px 0;">
+            Este programa de treinamento é uma ferramenta de orientação. A execução é de responsabilidade do praticante.
+          </p>
+          <p style="font-size: 13px; line-height: 1.6; color: #F5F5F5; font-weight: 700; margin: 0 0 10px 0;">
+            Ao acessar este painel, você declara que:
+          </p>
+          <ol style="font-size: 13px; line-height: 1.65; color: #D0D0D0; margin: 0 0 16px 0; padding-left: 20px;">
+            <li style="margin-bottom: 10px;">
+              Está em condições físicas e mentais de realizar atividade física e não possui restrição médica que impeça o treino.
+            </li>
+            <li style="margin-bottom: 10px;">
+              Realizará o aquecimento antes de cada sessão e não iniciará o treino sem ele.
+            </li>
+            <li style="margin-bottom: 10px;">
+              Incluirá alongamento e mobilidade na sua rotina, conforme orientado.
+            </li>
+            <li style="margin-bottom: 10px;">
+              Buscará auxílio de um profissional presente no local sempre que tiver dúvida sobre a execução de qualquer movimento.
+            </li>
+            <li style="margin-bottom: 10px;">
+              Progredirá a carga apenas quando a execução do movimento estiver tecnicamente correta, priorizando sempre a qualidade sobre a intensidade.
+            </li>
+            <li style="margin-bottom: 10px;">
+              Interromperá imediatamente o exercício em caso de dor, tontura, falta de ar ou qualquer desconforto anormal, e comunicará ao treinador.
+            </li>
+          </ol>
+          <p style="font-size: 13px; line-height: 1.6; color: #D0D0D0; margin: 0 0 14px 0;">
+            Você é responsável por informar ao treinador qualquer condição de saúde, lesão prévia, cirurgia recente, gestação ou uso de medicação que possa afetar o treino.
+          </p>
+          <p style="font-size: 12px; line-height: 1.5; color: #7A7A7A; margin: 0; font-style: italic;">
+            Este material não substitui avaliação médica.
+          </p>
+        </div>
+        <div style="padding-top: 14px; border-top: 1px solid rgba(255,201,60,0.2); margin-top: 14px;">
+          <div id="aceite-erro" style="color: #FF6B6B; font-size: 12px; margin-bottom: 10px; display: none;"></div>
+          <button type="button" class="btn-gold" id="btn-aceitar-termo" style="width: 100%;">
+            LI E ACEITO AS CONDIÇÕES
+          </button>
+          <p style="font-size: 11px; color: #7A7A7A; text-align: center; margin: 10px 0 0 0; line-height: 1.4;">
+            Seu aceite será registrado com data e hora.
+          </p>
+        </div>
+      </div>
+    </dialog>
+      <div class="sheet-overlay" id="sheet-overlay"></div>
+  <div class="sheet-acoes" id="sheet-acoes">
+    <div class="sheet-handle"></div>
+    <div class="sheet-titulo" id="sheet-titulo">Ações do aluno</div>
+    <button type="button" class="sheet-item" data-acao="espelho"><span class="icone">▤</span><span>Espelho do treino</span><span class="seta">›</span></button>
+    <button type="button" class="sheet-item" data-acao="volume">
+      <span class="icone">📊</span><span>Volume de treino</span><span class="seta">›</span>
+    </button>
+    <button type="button" class="sheet-item" data-acao="comparar">
+      <span class="icone">⚖️</span><span>Comparar semanas</span><span class="seta">›</span>
+    </button>
+    <button type="button" class="sheet-item" data-acao="avaliacao">
+      <span class="icone">📏</span><span>Avaliação física</span><span class="seta">›</span>
+    </button>
+    <button type="button" class="sheet-item" data-acao="anamnese">
+      <span class="icone">📋</span><span>Anamnese</span><span class="seta">›</span>
+    </button>
+    <button type="button" class="sheet-item" data-acao="entrega">
+      <span class="icone">📲</span><span>Enviar acesso ao app</span><span class="seta">›</span>
+    </button>
+    <button type="button" class="sheet-item" data-acao="pdf">
+      <span class="icone">📄</span><span>Baixar plano em PDF</span><span class="seta">›</span>
+    </button>
+    <button type="button" class="sheet-item" data-acao="editar">
+      <span class="icone">✏️</span><span>Editar cadastro</span><span class="seta">›</span>
+    </button>
+    <button type="button" class="sheet-item" data-acao="excluir" style="border-color: rgba(255,107,107,0.3);">
+      <span class="icone">🗑️</span><span style="color: #FF6B6B;">Excluir aluno</span><span class="seta">›</span>
+    </button>
+  </div>
+  </main>
+
+  <div class="notif-overlay" id="notif-overlay"></div>
+    <div class="aviso-overlay" id="aviso-overlay">
+    <div class="aviso-card" id="aviso-card">
+      <div class="aviso-icone" id="aviso-icone">🔔</div>
+      <h2 class="aviso-titulo" id="aviso-titulo">Aviso</h2>
+            <div class="aviso-lista" id="aviso-lista"></div>
+      <label class="aviso-nao-mostrar">
+        <input type="checkbox" id="aviso-nao-mostrar-chk">
+        <span>Não mostrar novamente hoje</span>
+      </label>
+      <div class="aviso-acoes">
+        <button type="button" class="btn-gold" id="btn-aviso-ok">OK</button>
+      </div>  
+    </div>
+  </div>
+  <aside class="notif-panel" id="notif-panel">
+    <div class="notif-panel-header">
+      <h3>Notificações</h3>
+      <div style="display: flex; gap: 6px;">
+        <button type="button" class="btn-ghost-sm" id="btn-notif-marcar-todas" style="font-size: 11px;">Marcar todas</button>
+        <button type="button" class="btn-ghost-sm" id="btn-notif-fechar" style="font-size: 16px;">✕</button>
+      </div>
+    </div>
+    <div class="notif-list" id="notif-list"></div>
+  </aside>
+
+  <footer class="app-fixed-footer">
+    <span>V.DIAS · CREF 054511-G/MG</span>
+  </footer>
+
+
+  <dialog id="vd-treino-dialogo" aria-labelledby="vd-treino-titulo">
+    <form id="vd-treino-checkin">
+      <h2 id="vd-treino-titulo">Antes de começar</h2>
+      <p id="vd-treino-mensagem" hidden></p>
+      <fieldset class="vd-treino-opcoes">
+        <legend>Como estou me sentindo hoje?</legend>
+        <label><input type="radio" name="vd-treino-estado" value="animado"><span aria-hidden="true">😃</span> Animado</label>
+        <label><input type="radio" name="vd-treino-estado" value="tranquilo"><span aria-hidden="true">😌</span> Tranquilo</label>
+        <label><input type="radio" name="vd-treino-estado" value="cansado"><span aria-hidden="true">😴</span> Cansado</label>
+        <label><input type="radio" name="vd-treino-estado" value="desanimado"><span aria-hidden="true">😕</span> Desanimado</label>
+        <label class="vd-treino-pular"><input type="radio" name="vd-treino-estado" value="">Prefiro não responder</label>
+      </fieldset>
+      <div class="vd-treino-acoes">
+        <button type="submit" class="btn-gold" id="vd-treino-comecar" disabled>Começar treino</button>
+        <button type="button" class="btn-ghost-sm" id="vd-treino-cancelar">Voltar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="vd-plano-pdf" class="v14dlg" aria-labelledby="vd-plano-pdf-titulo">
+<form method="dialog"><button class="btn-ghost-sm" aria-label="Fechar impressão">Fechar</button></form>
+<h2 id="vd-plano-pdf-titulo">Imprimir / Salvar PDF</h2>
+<label for="vd-plano-modo">Incluir no documento</label>
+<select id="vd-plano-modo" class="vd-select"><option value="atual">Semana atual</option><option value="escolher">Selecionar semanas</option><option value="todas">Plano completo</option></select>
+<fieldset></fieldset>
+<button type="button" data-preview class="btn-outline-gold">Visualizar PDF</button>
+<button type="button" data-print class="btn-gold" hidden>Imprimir / Salvar PDF</button>
+<div data-report></div>
+</dialog><!--VDIAS_CSS:41-->
+<dialog id="nut46" aria-label="Gestão alimentar">
+<div class="nhead"><div><small>V.DIAS   /   ACOMPANHAMENTO</small><h2>Alimentação</h2></div><button type="button" id="nclose">Fechar</button></div>
+<div class="ngrid"><aside><input type="search" id="nsearch" placeholder="Buscar nome ou código" aria-label="Buscar aluno"><div id="nlist"></div></aside><div id="nreport" aria-live="polite"></div></div>
+</dialog>
+<!--VDIAS_CSS:42-->
+<dialog id="vd44" aria-labelledby="vd44title">
+<header><h2 id="vd44title">Minha alimentação</h2><button type="button" id="vd44close">Fechar</button></header>
+<p id="vd44msg" role="status"></p>
+<div id="vd44body"></div>
+</dialog>
+<textarea id="vd-runtime-source" data-vdias-revisao="R4.8.45-RC2" data-anamnese="<?= anamnesePublica ?>" hidden aria-hidden="true"><!--VDIAS_RUNTIME--></textarea>
+<!--VDIAS_JS:00-boot.js-->
+<!--VDIAS_JS:02-motor-2d.js-->
+<!--VDIAS_JS:03-instalar-app.js-->
+<!--VDIAS_JS:04-duplicar-semana.js-->
+
+<!--VDIAS_JS:05-copiar-aluno.js-->
+<!--VDIAS_JS:06-apagar-sessao.js-->
+<!--VDIAS_JS:07-contratos-painel.js--><!--VDIAS_JS:08-contratos-acoes.js--><!--VDIAS_JS:09-contratos-financeiro.js--><!--VDIAS_JS:10-contratos-gestao.js--><!--VDIAS_JS:11-perfil-contratual.js--><dialog id="vd1463-cal-dialog" style="max-width:min(680px,94vw);width:100%;max-height:90vh;background:#151515;color:#eee;border:1px solid #8c713f;padding:12px;border-radius:12px">
+  <form method="dialog"><button class="btn-outline-gold">Fechar</button></form>
+  <label>Ano <select id="vd1463-cal-ano" class="vd-input"></select></label>
+  <button id="vd421-atualizar-aluno" type="button" class="btn-ghost-sm">Atualizar avisos</button>
+  <p id="vd1463-cal-msg" role="status"></p><div id="vd485-avisos"></div>
+  <img id="vd1463-cal-card" hidden alt="" style="display:block;width:100%;height:auto">
+</dialog>
+<!--VDIAS_JS:12-calendario-aluno.js-->
+<dialog id="vd09-dialog" aria-labelledby="vd09-titulo">
+  <div class="vd09-cab"><h2 id="vd09-titulo">Meu plano</h2><button id="vd09-fechar" class="btn-ghost-sm" type="button">Fechar</button></div>
+  <p id="vd09-status" role="status"></p>
+  <div id="vd09-resumo"></div>
+  <section>
+    <h3>Contrato</h3>
+    <button id="vd09-contrato" type="button" class="btn-outline-gold">Consultar documento registrado</button>
+    <p id="vd09-doc-status" role="status"></p>
+    <div id="vd09-documento"></div>
+    <form id="vd03-form" hidden>
+      <p>Você está assinando o contrato e o Anexo A. A autorização de imagem do Anexo B é tratada separadamente.</p>
+      <label><input id="vd03-aceite" type="checkbox" required> <span id="vd03-declaracao"></span></label>
+      <button id="vd03-assinar" type="submit" class="btn-gold" style="margin-top:10px">Assinar contrato</button>
+    </form>
+    <div id="vd03-recibos"></div>
+    <div id="vd03-copia" style="white-space:pre-wrap;overflow-wrap:anywhere"></div>
+  </section>
+</dialog>
+<!--VDIAS_JS:13-contrato-aluno.js-->
+</body>
+</html>
